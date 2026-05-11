@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kerium · La Roche-Posay Hair Care</title>
+
+  <!-- Favicon -->
+  <!--
+    IMAGEN: img/favicon.png
+    → Ícono de la pestaña del navegador
+    → Reemplaza con el favicon oficial de La Roche-Posay
+    → Dimensiones: 64×64 px o 180×180 px, formato PNG
+  -->
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+  <!-- El header y footer se inyectan dinámicamente por header-footer.js -->
+
+  <main>
+
+    <!-- ══════════════════════════════════════════
+         SECCIÓN HERO (PORTADA)
+         ══════════════════════════════════════════ -->
+    <section class="hero" id="home">
+
+      <!--
+        ════════════════════════════════════════════
+        IMAGEN HERO PRINCIPAL (FONDO / BANNER)
+        ════════════════════════════════════════════
+        OPCIÓN A — Imagen de fondo CSS:
+          En home.css, en el selector .hero, añade:
+          background-image: url("../img/hero-banner.jpg");
+          Dimensiones recomendadas: 1920×900 px, JPG/WebP
+          → Escena: modelo con cabello brillante o producto Kerium sobre fondo claro
+          → Paleta: tonos blancos/azul claro, limpio y dermatológico
+
+        OPCIÓN B — Imagen dentro del HTML:
+          Descomenta el <img> de abajo y elimina el ::before del CSS
+
+        <img src="img/hero-banner.jpg"
+             alt="Kerium – nueva línea capilar La Roche-Posay"
+             class="hero-bg-img" />
+        ════════════════════════════════════════════
+      -->
+
+      <div class="hero-content">
+        <span class="hero-badge">NUEVA LÍNEA CAPILAR</span>
+        <h1>CUIDADO QUE SE SIENTE DERMATOLÓGICAMENTE REFINADO</h1>
+        <p>
+          Kerium: la extensión capilar de La Roche-Posay para tratar el
+          ecosistema del cuero cabelludo. Champú, bálsamo, mascarilla y sérum
+          con enfoque de microbioma y barrera cutánea.
+        </p>
+        <div class="hero-actions">
+          <a href="productos.html#kerium-extension" class="btn-primary" data-i18n="discover">Descubrir</a>
+          <a href="historia.html" class="btn-secondary" data-i18n="learn.more">Saber más</a>
+        </div>
+      </div>
+
+      <!-- Visual derecho del hero -->
+      <div class="hero-visual" aria-hidden="true">
+    
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         BANDA DE CONFIANZA (TRUST STRIP)
+         ══════════════════════════════════════════ -->
+    <section class="trust-strip">
+      <div class="trust-item">
+        <!--
+          ICONO: icono de laboratorio / símbolo dermatológico
+          img/icon-lab.svg — 48×48 px, SVG monocromo
+        -->
+        <span class="trust-icon">🔬</span>
+        <span>Probado dermatológicamente</span>
+      </div>
+      <div class="trust-item">
+        <!--
+          ICONO: hoja / planta para "libre de sulfatos"
+          img/icon-leaf.svg — 48×48 px, SVG
+        -->
+        <span class="trust-icon">🌿</span>
+        <span>Sin sulfatos agresivos</span>
+      </div>
+      <div class="trust-item">
+        <!--
+          ICONO: gota de agua para "agua termal"
+          img/icon-water.svg — 48×48 px, SVG
+        -->
+        <span class="trust-icon">💧</span>
+        <span>Agua Termal de La Roche-Posay</span>
+      </div>
+      <div class="trust-item">
+        <!--
+          ICONO: corazón / piel sensible
+          img/icon-sensitive.svg — 48×48 px, SVG
+        -->
+        <span class="trust-icon">🩺</span>
+        <span>Apto para cuero cabelludo sensible</span>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         CONCEPTO DE MARCA
+         ══════════════════════════════════════════ -->
+    <section class="intro-split">
+      <div class="intro-text">
+        <span class="section-tag">Concepto de marca</span>
+        <h2 class="section-h2">Minimal, limpio y de confianza</h2>
+        <p>
+          Kerium mantiene el espíritu clínico y calmado de La Roche-Posay,
+          añadiendo una identidad enfocada en el cuero cabelludo sensible. Agua
+          termal rica en selenio, Madecassoside, LHA, prebióticos y vitaminas B3/B5
+          trabajan para calmar, reparar y equilibrar la rutina capilar.
+        </p>
+        <a href="historia.html" class="btn-secondary" style="margin-top:20px">Nuestra historia</a>
+      </div>
+
+      <div class="intro-img-placeholder" aria-hidden="true">
+        
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         PRODUCTOS DESTACADOS (3 PRODUCTOS)
+         ══════════════════════════════════════════ -->
+    <section class="products-preview" id="products">
+      <div class="section-header">
+        <span class="section-tag">La colección</span>
+        <h2 class="section-h2">La nueva línea capilar</h2>
+      </div>
+
+      <div class="product-grid-home">
+
+        <!-- ── CHAMPÚ ── -->
+        <article class="product-card-home">
+          <!--
+            ════════════════════════════════════════════
+            IMAGEN: CHAMPÚ KERIUM
+            ════════════════════════════════════════════
+            <img src="img/kerium-shampoo.png"
+                 alt="Kerium Champú"
+                 class="product-img" />
+            Dimensiones: 400×500 px, PNG con fondo transparente
+            → Foto del envase del champú sobre fondo blanco/azul claro
+            → Mismo ángulo para los 3 productos (consistencia visual)
+            ════════════════════════════════════════════
+          -->
+          <div class="product-img-wrap shampoo">
+            <img src="img/kerium-suavidad-extrema.png" alt="Kerium Suavidad Extrema" class="product-img" />
+          </div>
+          <div class="product-card-body">
+            <span class="product-family">Champú</span>
+            <h3>Kerium Suavidad Extrema</h3>
+            <p>Champú gel fisiológico de uso frecuente para cuero cabelludo sensible.</p>
+            <div class="product-price">RD$ 1,095</div>
+            <div class="card-actions">
+              <button class="btn-primary add-cart-btn" type="button" data-product="Kerium Suavidad Extrema" data-price="1095">
+                Añadir al carrito
+              </button>
+              <a href="productos.html" class="btn-secondary">Ver más</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── ACONDICIONADOR ── -->
+        <article class="product-card-home featured">
+          <!--
+            ════════════════════════════════════════════
+            IMAGEN: ACONDICIONADOR KERIUM
+            ════════════════════════════════════════════
+            <img src="img/kerium-conditioner.png"
+                 alt="Kerium Acondicionador"
+                 class="product-img" />
+            Dimensiones: 400×500 px, PNG con fondo transparente
+            ════════════════════════════════════════════
+          -->
+          <div class="product-img-wrap conditioner">
+            <img src="img/kerium-b5-baume.png" alt="Kerium B5 Baume" class="product-img" />
+            <span class="badge-featured">Nuevo</span>
+          </div>
+          <div class="product-card-body">
+            <span class="product-family">Acondicionador</span>
+            <h3>Kerium B5 Baume</h3>
+            <p>Bálsamo desenredante con Vitamina B5 para cerrar la cutícula y suavizar.</p>
+            <div class="product-price">RD$ 1,178</div>
+            <div class="card-actions">
+              <button class="btn-primary add-cart-btn" type="button" data-product="Kerium B5 Baume" data-price="1178">
+                Añadir al carrito
+              </button>
+              <a href="productos.html" class="btn-secondary">Ver más</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── MASCARILLA ── -->
+        <article class="product-card-home">
+          <!--
+            ════════════════════════════════════════════
+            IMAGEN: MASCARILLA KERIUM
+            ════════════════════════════════════════════
+            <img src="img/kerium-mask.png"
+                 alt="Kerium Mascarilla"
+                 class="product-img" />
+            Dimensiones: 400×500 px, PNG con fondo transparente
+            ════════════════════════════════════════════
+          -->
+          <div class="product-img-wrap mask">
+            <img src="img/kerium-lipid-repair.png" alt="Kerium Lipid-Repair" class="product-img" />
+          </div>
+          <div class="product-card-body">
+            <span class="product-family">Mascarilla</span>
+            <h3>Kerium Lipid-Repair</h3>
+            <p>Mascarilla de recuperación lipídica para devolver elasticidad sin engrasar.</p>
+            <div class="product-price">RD$ 2,499</div>
+            <div class="card-actions">
+              <button class="btn-primary add-cart-btn" type="button" data-product="Kerium Lipid-Repair" data-price="2499">
+                Añadir al carrito
+              </button>
+              <a href="productos.html" class="btn-secondary">Ver más</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="section-cta">
+        <a href="productos.html#kerium-extension" class="btn-primary">Ver toda la colección</a>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         BANNER EDITORIAL (FULL WIDTH)
+         ══════════════════════════════════════════ -->
+    <section class="editorial-banner">
+      <!--
+        ════════════════════════════════════════════
+        IMAGEN BANNER EDITORIAL (ancho completo)
+        ════════════════════════════════════════════
+        Añade esta imagen como fondo de .editorial-banner en home.css:
+          background-image: url("../img/editorial-banner.jpg");
+        O como <img> dentro de la sección:
+          <img src="img/editorial-banner.jpg"
+               alt="Kerium editorial"
+               class="editorial-bg" />
+
+        Dimensiones: 1920×600 px, JPG/WebP
+        → Foto gran angular: modelo con cabello en movimiento
+        → Colores fríos/azulados en la foto para reforzar identidad de marca
+        → Superponer texto con CSS (position: absolute)
+        ════════════════════════════════════════════
+      -->
+      <div class="editorial-overlay"></div>
+      <div class="editorial-content">
+        <span class="section-tag" style="color:#fff">Descúbrelo</span>
+        <h2 style="color:#fff;font-family:'Montserrat',sans-serif;font-size:clamp(1.8rem,4vw,3rem)">
+          Tu cabello merece ciencia dermatológica
+        </h2>
+        <a href="productos.html" class="btn-primary" style="background:#fff;color:#111">
+          Explorar productos
+        </a>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         BENEFICIOS
+         ══════════════════════════════════════════ -->
+    <section class="benefits-section">
+      <div class="section-header">
+        <span class="section-tag">Por qué funciona</span>
+        <h2 class="section-h2">Diseñado para mantener la esencia de la marca</h2>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-item">
+          <!--
+            IMAGEN/ICONO: img/benefit-derm.svg — 64×64 px
+            Icono de símbolo médico/dermatológico
+          -->
+          <div class="benefit-icon">🔬</div>
+          <h4>Inspiración dermatológica</h4>
+          <p>Fórmulas validadas por dermatólogos para cuero cabelludo sensible.</p>
+        </div>
+        <div class="benefit-item">
+          <!--
+            IMAGEN/ICONO: img/benefit-clean.svg — 64×64 px
+            Icono de pureza/limpieza
+          -->
+          <div class="benefit-icon">✨</div>
+          <h4>Visuals premium y limpios</h4>
+          <p>Diseño minimalista que refleja la confianza de la marca.</p>
+        </div>
+        <div class="benefit-item">
+          <!--
+            IMAGEN/ICONO: img/benefit-water.svg — 64×64 px
+            Icono de gota de agua / agua termal
+          -->
+          <div class="benefit-icon">💧</div>
+          <h4>Agua termal de La Roche-Posay</h4>
+          <p>Ingrediente emblema de la marca con propiedades calmantes probadas.</p>
+        </div>
+        <div class="benefit-item">
+          <!--
+            IMAGEN/ICONO: img/benefit-eco.svg — 64×64 px
+            Icono de sostenibilidad/hoja
+          -->
+          <div class="benefit-icon">🌿</div>
+          <h4>Compromiso sostenible</h4>
+          <p>Envases reciclables e ingredientes de origen responsable.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         TESTIMONIOS
+         ══════════════════════════════════════════ -->
+    <section class="testimonials-section">
+      <div class="section-header">
+        <span class="section-tag">Lo que dicen</span>
+        <h2 class="section-h2">Experiencias reales</h2>
+      </div>
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card">
+          <!--
+            IMAGEN: FOTO AVATAR CLIENTE 1
+            <img src="img/avatar-1.jpg" alt="Cliente 1" class="avatar" />
+            Dimensiones: 80×80 px, JPG, circular con border-radius:50%
+            → Foto de persona real o ilustración/avatar profesional
+          -->
+          <div class="avatar-placeholder">A</div>
+          <blockquote>"Mi cabello nunca ha estado tan suave. La mascarilla es un antes y un después."</blockquote>
+          <cite>— Ana García, Madrid</cite>
+        </div>
+
+        <div class="testimonial-card">
+          <!--
+            IMAGEN: FOTO AVATAR CLIENTE 2
+            <img src="img/avatar-2.jpg" alt="Cliente 2" class="avatar" />
+            Dimensiones: 80×80 px, JPG
+          -->
+          <div class="avatar-placeholder">M</div>
+          <blockquote>"Tengo el cuero cabelludo muy sensible y por fin encontré un champú que no me irrita."</blockquote>
+          <cite>— María López, Barcelona</cite>
+        </div>
+
+        <div class="testimonial-card">
+          <!--
+            IMAGEN: FOTO AVATAR CLIENTE 3
+            <img src="img/avatar-3.jpg" alt="Cliente 3" class="avatar" />
+            Dimensiones: 80×80 px, JPG
+          -->
+          <div class="avatar-placeholder">C</div>
+          <blockquote>"La fragancia es increíble y el acondicionador deja el pelo brillante todo el día."</blockquote>
+          <cite>— Carlos Ruiz, Valencia</cite>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SECCIÓN INSTAGRAM
+         ══════════════════════════════════════════ -->
+    <section class="instagram-section">
+      <div class="section-header">
+        <span class="section-tag">@kerium_do</span>
+        <h2 class="section-h2">Síguenos en Instagram</h2>
+      </div>
+
+      <div class="instagram-grid">
+        <!--
+          ════════════════════════════════════════════
+          IMÁGENES: GALERÍA DE INSTAGRAM (6 fotos)
+          ════════════════════════════════════════════
+          Reemplaza cada .ig-thumb con una <img> real:
+
+          <a href="https://www.instagram.com/larocheposay/" target="_blank" rel="noopener" class="ig-thumb">
+            <img src="img/ig-post-1.jpg" alt="Instagram post 1" />
+          </a>
+
+          Para cada uno (ig-post-1.jpg hasta ig-post-6.jpg):
+          Dimensiones: 400×400 px, JPG/WebP, formato cuadrado
+          → Fotos de estilo de vida con productos Kerium
+          → Paleta: blancos, azules suaves, texturas naturales
+          ════════════════════════════════════════════
+        -->
+        <a href="https://www.instagram.com/kerium_do?igsh=bGgyM2JpbWx3YXpn&utm_source=qr" target="_blank" rel="noopener" class="ig-thumb" aria-label="Instagram Kerium post 1">
+          <img src="img/ig-post-1.jpg" alt="Instagram post 1" />
+        </a>
+        <a href="https://www.instagram.com/kerium_do?igsh=bGgyM2JpbWx3YXpn&utm_source=qr" target="_blank" rel="noopener" class="ig-thumb" aria-label="Instagram Kerium post 2">
+          <img src="img/ig-post-2.jpg" alt="Instagram post 2" />
+        </a>
+        <a href="https://www.instagram.com/kerium_do?igsh=bGgyM2JpbWx3YXpn&utm_source=qr" target="_blank" rel="noopener" class="ig-thumb" aria-label="Instagram Kerium post 3">
+          <img src="img/ig-post-3.jpg" alt="Instagram post 3" />
+        </a>
+        <a href="https://www.instagram.com/kerium_do?igsh=bGgyM2JpbWx3YXpn&utm_source=qr" target="_blank" rel="noopener" class="ig-thumb" aria-label="Instagram Kerium post 4">
+          <img src="img/ig-post-4.jpg" alt="Instagram post 4" />
+        </a>
+        <a href="https://www.instagram.com/kerium_do?igsh=bGgyM2JpbWx3YXpn&utm_source=qr" target="_blank" rel="noopener" class="ig-thumb" aria-label="Instagram Kerium post 5">
+          <img src="img/ig-post-5.jpg" alt="Instagram post 5" />
+        </a>
+        <a href="https://www.instagram.com/kerium_do?igsh=bGgyM2JpbWx3YXpn&utm_source=qr" target="_blank" rel="noopener" class="ig-thumb" aria-label="Instagram Kerium post 6">
+          <img src="img/ig-post-6.jpg" alt="Instagram post 6" />
+        </a>
+      </div>
+
+      <div class="instagram-video-feature">
+        <div class="instagram-video-copy">
+          <span class="section-tag">@kerium_do</span>
+          <h3>Recordatorio de rutina Kerium</h3>
+          <p>Contenido vertical para reforzar la extensión de línea en Instagram Stories.</p>
+        </div>
+        <video class="instagram-video" controls playsinline preload="metadata" poster="img/ig-post-1.jpg">
+          <source src="video/recordatorio-ig-video-gif-story.mp4" type="video/mp4" />
+          Tu navegador no soporta video HTML5.
+        </video>
+      </div>
+
+      <div class="section-cta">
+        <a href="https://www.instagram.com/kerium_do?igsh=bGgyM2JpbWx3YXpn&utm_source=qr" target="_blank" rel="noopener" class="btn-secondary">
+          <svg style="width:18px;height:18px;margin-right:8px;vertical-align:middle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          Seguir en Instagram
+        </a>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         NEWSLETTER (SUSCRIPCIÓN)
+         ══════════════════════════════════════════ -->
+    <section class="newsletter-section" id="newsletter">
+      <!--
+        IMAGEN DE FONDO DEL NEWSLETTER (opcional)
+        En home.css en .newsletter-section, añade:
+        background-image: url("../img/newsletter-bg.jpg");
+        Dimensiones: 1920×400 px, JPG con tono azul claro o blanco
+      -->
+      <div class="newsletter-content">
+        <span class="section-tag">Newsletter</span>
+        <h2 class="section-h2">Recibe novedades y consejos capilares</h2>
+        <p>Sé el primero en conocer nuevos lanzamientos, rutinas expertas y ofertas exclusivas.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="tu@email.com" required aria-label="Tu correo electrónico" />
+          <button type="submit" class="btn-primary" data-i18n="subscribe">Suscribirse</button>
+        </form>
+        <p class="form-status" id="newsletterStatus"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="javascript/header-footer.js"></script>
+  <script src="javascript/shared.js"></script>
+  <script src="javascript/home.js"></script>
+</body>
+</html>

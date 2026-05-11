@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ofertas · Kerium La Roche-Posay</title>
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/ofertas.css" />
+</head>
+<body>
+
+  <main>
+
+    <!-- ══════════════════════════════════════════
+         HERO OFERTAS
+         ══════════════════════════════════════════ -->
+    <section class="ofertas-hero">
+      <!--
+        IMAGEN FONDO HERO OFERTAS:
+        En ofertas.css, en .ofertas-hero, añade:
+          background-image:
+            linear-gradient(to right, rgba(238,245,250,0.97) 40%, rgba(238,245,250,0.65)),
+            url("../img/ofertas-hero.jpg");
+          background-size: cover;
+          background-position: center;
+        Dimensiones: 1920×600 px, JPG
+        → Foto de los sets/rutinas Kerium en packaging premium
+        → Ambientación de regalo / gift guide
+      -->
+      <div class="ofertas-hero-content">
+        <span class="hero-badge">Rutinas sugeridas</span>
+        <h1>Combinaciones Kerium pensadas por necesidad</h1>
+        <p>
+          Descubre nuestros sets curados y guías de regalo. Combina champú,
+          bálsamo, mascarilla y sérum en rutinas pensadas para el cuero cabelludo sensible.
+        </p>
+        <a href="#sets" class="btn-primary">Ver combinaciones</a>
+      </div>
+
+      <!--
+        IMAGEN DERECHA DEL HERO
+        REEMPLAZA .ofertas-hero-visual con:
+        <img src="img/ofertas-hero-set.png"
+             alt="Set regalo Kerium"
+             class="ofertas-hero-img" />
+        Dimensiones: 600×500 px, PNG con fondo transparente
+        → Foto del set de regalo (caja + 3 productos)
+      -->
+      <div class="ofertas-hero-visual">
+        <img src="img/ofertas-hero-set.png" alt="Set regalo Kerium" class="ofertas-hero-img" />
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         BANNER PROMOCIONAL (STICKY)
+         ══════════════════════════════════════════ -->
+    <div class="promo-banner">
+      <span>🎁 Recibe <strong>10% de descuento</strong> en tu primer pedido · Código: <strong>KERIUM10</strong></span>
+      <button type="button" id="closeBanner" aria-label="Cerrar">✕</button>
+    </div>
+
+    <!-- ══════════════════════════════════════════
+         CONTADORES DE OFERTA
+         ══════════════════════════════════════════ -->
+    <section class="countdown-section">
+      <div class="countdown-inner">
+        <span>⏳ Oferta especial termina en:</span>
+        <div class="countdown-timer">
+          <div class="cd-unit"><span id="cdHours">23</span><small>horas</small></div>
+          <div class="cd-sep">:</div>
+          <div class="cd-unit"><span id="cdMins">59</span><small>minutos</small></div>
+          <div class="cd-sep">:</div>
+          <div class="cd-unit"><span id="cdSecs">59</span><small>segundos</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SETS / RUTINAS (GRID PRINCIPAL)
+         ══════════════════════════════════════════ -->
+    <section class="sets-section" id="sets">
+      <div class="sets-inner">
+        <div class="section-header" style="margin-bottom:40px">
+          <span class="section-tag">Rutinas recomendadas</span>
+          <h2 class="section-h2">Combinaciones Kerium por necesidad</h2>
+        </div>
+
+        <div class="sets-grid">
+
+          <!-- SET 1 -->
+          <article class="set-card">
+            <div class="set-badge">15% DTO</div>
+            <!--
+              ════════════════════════════════════════════
+              IMAGEN: SET DE HIDRATACIÓN
+              ════════════════════════════════════════════
+              <img src="img/set-hidratacion.png"
+                   alt="Set Hidratación Kerium"
+                   class="set-img" />
+              Dimensiones: 500×400 px, PNG transparente
+              → Foto del set de 3 productos (hidratación)
+              → Misma iluminación y ángulo para todos los sets
+              ════════════════════════════════════════════
+            -->
+            <div class="set-img-wrap">
+              <img src="img/set-hidratacion.png" alt="Set Hidratación Kerium" class="set-img" />
+            </div>
+            <div class="set-body">
+              <span class="set-family">Rutina Confort</span>
+              <h3>Set Cuero Cabelludo Sensible</h3>
+              <p>Kerium Suavidad Extrema + Kerium B5 Baume + Kerium Niacin-Barrier</p>
+              <ul class="set-includes">
+                <li>Kerium Suavidad Extrema</li>
+                <li>Kerium B5 Baume 236ml</li>
+                <li>Kerium Niacin-Barrier 118ml</li>
+              </ul>
+              <div class="set-actions">
+                <button class="btn-primary add-cart-btn" type="button" data-product="Set Cuero Cabelludo Sensible">
+                  Añadir al carrito
+                </button>
+                <a href="carrito.html" class="btn-secondary">Ver carrito</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- SET 2 -->
+          <article class="set-card featured-set">
+            <div class="set-badge">20% DTO</div>
+            <div class="set-badge-top">MÁS POPULAR</div>
+            <!--
+              IMAGEN: SET REPARACIÓN
+              <img src="img/set-reparacion.png" alt="Set Reparación Kerium" class="set-img" />
+              Dimensiones: 500×400 px, PNG transparente
+            -->
+            <div class="set-img-wrap">
+              <img src="img/set-reparacion.png" alt="Set Reparación Kerium" class="set-img" />
+            </div>
+            <div class="set-body">
+              <span class="set-family">Rutina Reparación</span>
+              <h3>Set Lipid-Repair</h3>
+              <p>Kerium Suavidad Extrema + Kerium B5 Baume + Kerium Lipid-Repair</p>
+              <ul class="set-includes">
+                <li>Kerium Suavidad Extrema</li>
+                <li>Kerium B5 Baume 236ml</li>
+                <li>Kerium Lipid-Repair 473ml</li>
+              </ul>
+              <div class="set-actions">
+                <button class="btn-primary add-cart-btn" type="button" data-product="Set Lipid-Repair">
+                  Añadir al carrito
+                </button>
+                <a href="carrito.html" class="btn-secondary">Ver carrito</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- SET 3 -->
+          <article class="set-card">
+            <div class="set-badge">15% DTO</div>
+            <!--
+              IMAGEN: SET VOLUMEN
+              <img src="img/set-volumen.png" alt="Set Volumen Kerium" class="set-img" />
+              Dimensiones: 500×400 px, PNG transparente
+            -->
+            <div class="set-img-wrap">
+              <img src="img/set-volumen.png" alt="Set Antipolución Kerium" class="set-img" />
+            </div>
+            <div class="set-body">
+              <span class="set-family">Rutina Barrera</span>
+              <h3>Set Antipolución</h3>
+              <p>Kerium Niacin-Barrier + Kerium B5 Baume + Kerium Lipid-Repair</p>
+              <ul class="set-includes">
+                <li>Kerium Niacin-Barrier 118ml</li>
+                <li>Kerium B5 Baume 236ml</li>
+                <li>Kerium Lipid-Repair 473ml</li>
+              </ul>
+              <div class="set-actions">
+                <button class="btn-primary add-cart-btn" type="button" data-product="Set Antipolución">
+                  Añadir al carrito
+                </button>
+                <a href="carrito.html" class="btn-secondary">Ver carrito</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- SET 4 -->
+          <article class="set-card">
+            <div class="set-badge">25% DTO</div>
+            <!--
+              IMAGEN: SET REGALO COMPLETO
+              <img src="img/set-regalo.png" alt="Kit Kerium Completo" class="set-img" />
+              Dimensiones: 500×400 px, PNG transparente
+              → Los 4 productos de la extensión Kerium en caja de regalo
+            -->
+            <div class="set-img-wrap">
+              <img src="img/set-regalo.png" alt="Kit completo Kerium" class="set-img" />
+            </div>
+            <div class="set-body">
+              <span class="set-family">Kit Completo</span>
+              <h3>Kerium Discovery Kit</h3>
+              <p>Los 4 productos de la extensión Kerium en formato de regalo premium.</p>
+              <ul class="set-includes">
+                <li>Kerium Suavidad Extrema</li>
+                <li>Kerium B5 Baume</li>
+                <li>Kerium Lipid-Repair</li>
+                <li>Kerium Niacin-Barrier</li>
+              </ul>
+              <div class="set-actions">
+                <button class="btn-primary add-cart-btn" type="button" data-product="Kerium Discovery Kit">
+                  Añadir al carrito
+                </button>
+                <a href="carrito.html" class="btn-secondary">Ver carrito</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         GUÍA DE REGALO (GIFT GUIDE VISUAL)
+         ══════════════════════════════════════════ -->
+    <section class="gift-guide">
+      <!--
+        ════════════════════════════════════════════
+        IMAGEN GIFT GUIDE (sección dividida)
+        ════════════════════════════════════════════
+        REEMPLAZA .gift-img-ph con:
+        <img src="img/gift-guide.jpg"
+             alt="Guía de regalo Kerium"
+             class="gift-img" />
+        Dimensiones: 700×500 px, JPG
+        → Foto de caja de regalo abierta con los productos
+        → Lazos, papel de seda, presentación premium
+        ════════════════════════════════════════════
+      -->
+      <div class="gift-visual">
+        <img src="img/gift-guide.jpg" alt="Gift guide Kerium" class="gift-img" />
+      </div>
+      <div class="gift-text">
+        <span class="section-tag">Uso sugerido</span>
+        <h2 class="section-h2">Cómo presentar la línea de forma clara y útil</h2>
+        <p>
+          Nuestras rutinas curadas hacen el regalo ideal para cualquier ocasión.
+          Packaging premium, fórmulas dermatológicas y presentación lista para regalar.
+        </p>
+        <ul class="gift-list">
+          <li>✓ Envío gratuito en pedidos superiores a 3 artículos</li>
+          <li>✓ Packaging eco-friendly y reutilizable</li>
+          <li>✓ Posibilidad de incluir mensaje personalizado</li>
+        </ul>
+        <a href="#sets" class="btn-primary" style="margin-top:24px;display:inline-flex">
+          Revisar rutinas
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Franja fija inferior -->
+  <div class="sticky-offer" id="stickyOffer">
+    <span>🎁 <strong>KERIUM10</strong> — 10% de descuento en tu primer pedido</span>
+    <button type="button" id="closeStickyOffer">✕</button>
+  </div>
+
+  <script src="javascript/header-footer.js"></script>
+  <script src="javascript/shared.js"></script>
+  <script src="javascript/ofertas.js"></script>
+</body>
+</html>

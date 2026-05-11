@@ -1,0 +1,2612 @@
+{
+  "_meta": {
+    "catalogName": "Catálogo Kerium y La Roche-Posay",
+    "version": 2,
+    "notes": [
+      "Catálogo reorganizado por familias de marca y tipo de producto.",
+      "Las imágenes de catálogo usan nombres normalizados derivados de product.name.",
+      "Los precios Kerium se integran desde la tabla de precios proporcionada por el usuario."
+    ]
+  },
+  "categoryLabels": {
+    "all": "Todos",
+    "cleanser": "Limpiadores",
+    "moisturizer": "Cremas",
+    "serum": "Sérums",
+    "sunscreen": "Protectores solares",
+    "treatment": "Tratamientos",
+    "body": "Cuerpo",
+    "hair": "Cabello"
+  },
+  "hairSubcategories": {
+    "shampoo": "Champú",
+    "conditioner": "Acondicionador",
+    "mask": "Mascarilla",
+    "serum": "Sérum"
+  },
+  "sections": [
+    {
+      "id": "familia-agua-micelar",
+      "title": "Agua Micelar",
+      "description": "Limpieza y desmaquillado de alta tolerancia para piel sensible."
+    },
+    {
+      "id": "familia-agua-termal",
+      "title": "Agua Termal",
+      "description": "Cuidado calmante con Agua Termal de La Roche-Posay."
+    },
+    {
+      "id": "familia-effaclar",
+      "title": "Effaclar",
+      "description": "Rutina para piel grasa, imperfecciones y tendencia acneica."
+    },
+    {
+      "id": "familia-toleriane",
+      "title": "Toleriane",
+      "description": "Alta tolerancia para piel sensible o reactiva."
+    },
+    {
+      "id": "familia-toleriane-sensitive",
+      "title": "Toleriane Sensitive",
+      "description": "Hidratación prebiótica para piel sensible."
+    },
+    {
+      "id": "familia-toleriane-dermallergo",
+      "title": "Toleriane Dermallergo",
+      "description": "Cuidado calmante para piel alérgica o ultra sensible."
+    },
+    {
+      "id": "familia-toleriane-rosaliac",
+      "title": "Toleriane Rosaliac",
+      "description": "Cuidado de piel sensible con rojeces."
+    },
+    {
+      "id": "familia-hydraphase-ha",
+      "title": "Hydraphase HA",
+      "description": "Hidratación profunda con ácido hialúrónico y agua termal."
+    },
+    {
+      "id": "familia-hyalu-b5",
+      "title": "Hyalu B5",
+      "description": "Hidratación, reparación y relleno con ácido hialúrónico."
+    },
+    {
+      "id": "familia-pure-vitamin-c",
+      "title": "Pure Vitamin C",
+      "description": "Luminosidad y corrección antioxidante para piel sensible."
+    },
+    {
+      "id": "familia-retinol-b3",
+      "title": "Retinol B3",
+      "description": "Corrección nocturna para arrugas y textura irregular."
+    },
+    {
+      "id": "familia-mela-b3",
+      "title": "Mela B3",
+      "description": "Rutina antimanchas con niacinamida."
+    },
+    {
+      "id": "familia-pigmentclar",
+      "title": "Pigmentclar",
+      "description": "Corrección de manchas y tono irregular."
+    },
+    {
+      "id": "familia-nutritic",
+      "title": "Nutritic",
+      "description": "Nutrición para piel seca y sensible."
+    },
+    {
+      "id": "familia-cicaplast",
+      "title": "Cicaplast",
+      "description": "Reparación y cuidado de barrera para piel irritada o fragilizada."
+    },
+    {
+      "id": "familia-lipikar",
+      "title": "Lipikar",
+      "description": "Cuidado corporal para piel seca, sensible o con tendencia atópica."
+    },
+    {
+      "id": "familia-anthelios",
+      "title": "Anthelios",
+      "description": "Fotoprotección dermatológica para uso diario, cuerpo y rostro."
+    },
+    {
+      "id": "familia-anthelios-uvmune-400",
+      "title": "Anthelios UVMune 400",
+      "description": "Protección avanzada contra rayos UVA ultralargos."
+    },
+    {
+      "id": "familia-anthelios-uvair",
+      "title": "Anthelios UVAir",
+      "description": "Fotoprotección ultraligera con acabado aireado."
+    },
+    {
+      "id": "familia-anthelios-uvsport",
+      "title": "Anthelios UVSPORT",
+      "description": "Protección solar para actividad intensa, sudor y humedad."
+    },
+    {
+      "id": "familia-anthelios-dermo-pediatrics",
+      "title": "Anthelios Dermo-Pediatrics",
+      "description": "Protección solar para piel infantil sensible."
+    },
+    {
+      "id": "familia-anthelios-uvmune-400-dermo-pediatrics",
+      "title": "Anthelios UVMune 400 Dermo-Pediatrics",
+      "description": "Productos de la familia Anthelios UVMune 400 Dermo-Pediatrics."
+    },
+    {
+      "id": "familia-anthelios-uvmune-400-oil-control",
+      "title": "Anthelios UVMune 400 Oil Control",
+      "description": "Productos de la familia Anthelios UVMune 400 Oil Control."
+    },
+    {
+      "id": "familia-physiological",
+      "title": "Physiological",
+      "description": "Productos de la familia Physiological."
+    },
+    {
+      "id": "familia-posthelios",
+      "title": "Posthelios",
+      "description": "Productos de la familia Posthelios."
+    },
+    {
+      "id": "familia-retinol",
+      "title": "Retinol",
+      "description": "Productos de la familia Retinol."
+    },
+    {
+      "id": "familia-toleriane-kerium-ds",
+      "title": "Toleriane Kerium DS",
+      "description": "Cuidado dermatológico para descamación y sensibilidad."
+    },
+    {
+      "id": "familia-toleriane-make-up",
+      "title": "Toleriane Make-Up",
+      "description": "Maquillaje de alta tolerancia para piel sensible."
+    },
+    {
+      "id": "kerium-extension",
+      "title": "Extensión de línea Kerium",
+      "description": "Rutina capilar dermatológica para cuero cabelludo sensible: shampoo, bálsamo B5, mascarilla lipid-repair y sérum niacin-barrier."
+    }
+  ],
+  "products": [
+    {
+      "name": "Agua Micelar Piel Reactiva",
+      "category": "cleanser",
+      "family": "Agua Micelar",
+      "description": "Limpiador y desmaquillante para piel reactiva, pensado para dejar sensación de confort.",
+      "claims": [
+        "Limpia impurezas y maquillaje",
+        "Ayuda a calmar la piel reactiva",
+        "Deja la piel suave"
+      ],
+      "image": "img/agua-micelar-piel-reactiva.png",
+      "alt": "Agua Micelar Piel Reactiva La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-agua-micelar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Agua Micelar",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Agua Micelar Piel Sensible",
+      "category": "cleanser",
+      "family": "Agua Micelar",
+      "description": "Limpiador, desmaquillante y calmante para piel sensible.",
+      "claims": [
+        "Limpia impurezas, maquillaje y contaminación",
+        "Calma la piel sensible",
+        "Respeta el equilibrio fisiológico de la piel"
+      ],
+      "image": "img/agua-micelar-piel-sensible.png",
+      "alt": "Agua Micelar Piel Sensible La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-agua-micelar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Agua Micelar",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Agua Micelar Oil Infused",
+      "category": "cleanser",
+      "family": "Agua Micelar",
+      "description": "El agua micelar elimina incluso el maquillaje resistente al agua y respeta el equilibrio de las pieles sensibles.",
+      "claims": [
+        "Limpiador y desmaquillante waterproof todo en uno",
+        "Calma la piel y respeta el equilibrio de la piel sensible",
+        "No necesita aclarado. Sin acabado graso"
+      ],
+      "image": "img/agua-micelar-oil-infused.png",
+      "alt": "Agua Micelar Oil Infused La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-agua-micelar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Agua Micelar",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Effaclar Agua Micelar",
+      "category": "cleanser",
+      "family": "Effaclar",
+      "description": "Agua micelar limpiadora y desmaquillante para piel grasa y sensible.",
+      "claims": [
+        "Limpia impurezas y maquillaje",
+        "Ayuda a purificar la piel",
+        "Pensada para piel grasa y sensible"
+      ],
+      "image": "img/effaclar-agua-micelar.png",
+      "alt": "Effaclar Agua Micelar La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-effaclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Effaclar",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Agua Termal",
+      "category": "treatment",
+      "family": "Agua Termal",
+      "description": "Bruma de agua termal calmante para refrescar y ayudar a reducir la irritación.",
+      "claims": [
+        "Propiedades calmantes y protectoras",
+        "Ayuda a reducir la irritación de la piel",
+        "Ayuda a reequilibrar y reforzar el microbioma"
+      ],
+      "image": "img/agua-termal.png",
+      "alt": "Agua Termal La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-agua-termal",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Agua Termal",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Anthelios UVMune 400 Fluido Antimanchas SPF50+",
+      "category": "sunscreen",
+      "family": "Anthelios UVMune 400",
+      "description": "Fluido solar antimanchas que protege de los rayos UVA ultralargos y ayuda a prevenir la pigmentación causada por la luz visible de alta energía.",
+      "claims": [
+        "Protege frente a rayos UVA ultralargos y luz visible de alta energía",
+        "Recomendado para todo tipo de tonos y pieles",
+        "Hipoalergénico y testado dermatológicamente"
+      ],
+      "image": "img/anthelios-uvmune-400-fluido-antimanchas-spf50-plus.png",
+      "alt": "Anthelios UVMune 400 Fluido Antimanchas SPF50+ La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-anthelios-uvmune-400",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVMune 400",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios UVAir SPF50+ Serum Solar",
+      "category": "sunscreen",
+      "family": "Anthelios UVAir",
+      "description": "Sérum protector solar tan ligero como el aire, con cobertura ligera y natural que se funde con la piel.",
+      "claims": [
+        "Protección UV de amplio espectro: SPF50+ y PA++++",
+        "Tecnología UVAir: película de aire ultraligera, doble protección y base sérum",
+        "Muy fácil de aplicar, textura invisible en todos los fototipos"
+      ],
+      "image": "img/anthelios-uvair-spf50-plus-serum-solar.png",
+      "alt": "Anthelios UVAir SPF50+ Serum Solar La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-anthelios-uvair",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVAir",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios UVAir SPF50+ Serum Solar con Color",
+      "category": "sunscreen",
+      "family": "Anthelios UVAir",
+      "description": "Sérum protector solar con color, tan ligero como el aire, con cobertura ligera y natural que se funde con la piel.",
+      "claims": [
+        "Protección UV de amplio espectro: SPF50+ y PA++++",
+        "Tecnología UVAir con pigmentos, doble protección y base sérum",
+        "Muy fácil de aplicar, textura invisible en todos los fototipos"
+      ],
+      "image": "img/anthelios-uvair-spf50-plus-serum-solar-con-color.png",
+      "alt": "Anthelios UVAir SPF50+ Serum Solar con Color La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-anthelios-uvair",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVAir",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios UVAir Vitamin Sun Stick SPF50+",
+      "category": "sunscreen",
+      "family": "Anthelios UVAir",
+      "description": "Stick solar antipolución con una textura tan ligera como el aire y protección UVA/UVB muy alta.",
+      "claims": [
+        "Resistente al sudor y al agua, con acabado transparente y luminoso",
+        "Enriquecido con Vitamina E y Astaxantina para hidratar y proteger la barrera cutánea",
+        "Muy fácil de aplicar, textura invisible en todos los fototipos"
+      ],
+      "image": "img/anthelios-uvair-vitamin-sun-stick-spf50-plus.png",
+      "alt": "Anthelios UVAir Vitamin Sun Stick SPF50+ La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-anthelios-uvair",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVAir",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios 100KA+ Med",
+      "category": "sunscreen",
+      "family": "Anthelios",
+      "description": "Producto sanitario para ayudar a prevenir la queratosis actínica.",
+      "claims": [
+        "Ayuda en la prevención de la queratosis actínica",
+        "Protección UVA/UVB de amplio espectro",
+        "Pensado para piel con daño solar acumulado"
+      ],
+      "image": "img/anthelios-100ka-plus-med.png",
+      "alt": "Anthelios 100KA+ Med La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios Spray Invisible SPF30",
+      "category": "sunscreen",
+      "family": "Anthelios",
+      "description": "Spray solar invisible con muy alta protección UV.",
+      "claims": [
+        "Protección de amplio espectro",
+        "Textura ligera no grasa",
+        "Probado bajo control dermatológico"
+      ],
+      "image": "img/anthelios-spray-invisible-spf30.png",
+      "alt": "Anthelios Spray Invisible SPF30 La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios Age Correct SPF50",
+      "category": "sunscreen",
+      "family": "Anthelios",
+      "description": "Fotocorrección diaria antiedad con protección SPF50.",
+      "claims": [
+        "Ayuda a prevenir signos de la edad",
+        "Protección de amplio espectro",
+        "Con activos dermatológicos correctores"
+      ],
+      "image": "img/anthelios-age-correct-spf50.png",
+      "alt": "Anthelios Age Correct SPF50 La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios Age Correct con Color SPF50",
+      "category": "sunscreen",
+      "family": "Anthelios",
+      "description": "Fotocorrección diaria antiedad con color y protección SPF50.",
+      "claims": [
+        "Ayuda a proteger y corregir la piel",
+        "Unifica visualmente el tono",
+        "Protección diaria de amplio espectro"
+      ],
+      "image": "img/anthelios-age-correct-con-color-spf50.png",
+      "alt": "Anthelios Age Correct con Color SPF50 La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios Dermo-Pediatrics Loción para Bebés SPF50+",
+      "category": "sunscreen",
+      "family": "Anthelios Dermo-Pediatrics",
+      "description": "Protector solar para bebés, pensado para pieles sensibles.",
+      "claims": [
+        "Protección muy alta para piel delicada",
+        "Apto para piel sensible de bebés",
+        "Ayuda frente a rayos UVA y UVB"
+      ],
+      "image": "img/anthelios-dermo-pediatrics-locion-para-bebes-spf50-plus.png",
+      "alt": "Anthelios Dermo-Pediatrics Loción para Bebés SPF50+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios-dermo-pediatrics",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios Dermo-Pediatrics",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios Dermo-Pediatrics Loción Wet Skin SPF50+",
+      "category": "sunscreen",
+      "family": "Anthelios Dermo-Pediatrics",
+      "description": "Loción solar infantil resistente al agua para piel húmeda.",
+      "claims": [
+        "Muy alta protección solar",
+        "Resistente al agua",
+        "Apta para piel sensible infantil"
+      ],
+      "image": "img/anthelios-dermo-pediatrics-locion-wet-skin-spf50-plus.png",
+      "alt": "Anthelios Dermo-Pediatrics Loción Wet Skin SPF50+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios-dermo-pediatrics",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios Dermo-Pediatrics",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios Family Spray SPF50+",
+      "category": "sunscreen",
+      "family": "Anthelios",
+      "description": "Spray solar familiar de cuerpo con muy alta protección UV.",
+      "claims": [
+        "Protección de amplio espectro",
+        "Apto para adultos y niños",
+        "Resistente al agua, sudor y arena"
+      ],
+      "image": "img/anthelios-family-spray-spf50-plus.png",
+      "alt": "Anthelios Family Spray SPF50+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios Leche Hidratante SPF50+ Eco-Sostenible",
+      "category": "sunscreen",
+      "family": "Anthelios",
+      "description": "Leche solar hidratante de cuerpo con alta protección UV y tubo eco-sostenible.",
+      "claims": [
+        "Muy alta protección UVA/UVB",
+        "Ayuda frente al estrés oxidativo",
+        "Formato más respetuoso con el planeta"
+      ],
+      "image": "img/anthelios-leche-hidratante-spf50-plus-eco-sostenible.png",
+      "alt": "Anthelios Leche Hidratante SPF50+ Eco-Sostenible La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios UVSPORT Bruma Invisible Refrescante SPF50+",
+      "category": "sunscreen",
+      "family": "Anthelios UVSPORT",
+      "description": "Bruma solar invisible refrescante con protección UVA ultralarga. Muy resistente al agua.",
+      "claims": [
+        "Protección UVA ultralarga",
+        "Textura ligera e invisible",
+        "Resistente al agua y sudor"
+      ],
+      "image": "img/anthelios-uvsport-bruma-invisible-refrescante-spf50-plus.png",
+      "alt": "Anthelios UVSPORT Bruma Invisible Refrescante SPF50+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios-uvsport",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVSPORT",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios UVSPORT Loción Resistente al Sudor y la Humedad SPF50+",
+      "category": "sunscreen",
+      "family": "Anthelios UVSPORT",
+      "description": "Protector solar de deporte resistente al sudor y la humedad. Muy alta protección UV.",
+      "claims": [
+        "Protección muy alta SPF50+",
+        "Diseñada para actividades deportivas intensas",
+        "Resistente al sudor y a la humedad"
+      ],
+      "image": "img/anthelios-uvsport-locion-resistente-al-sudor-y-la-humedad-spf50-plus.png",
+      "alt": "Anthelios UVSPORT Loción Resistente al Sudor y la Humedad SPF50+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios-uvsport",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVSPORT",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios UVSPORT Pró-Resistancia Protector Solar Stick SPF50+",
+      "category": "sunscreen",
+      "family": "Anthelios UVSPORT",
+      "description": "Protector solar en barra formato stick con máxima eficacia para zonas delicadas.",
+      "claims": [
+        "Protector solar formato stick SPF50+",
+        "Filtro innovador MEXORYL 400",
+        "Muy eficaz contra rayos UV más penetrantes"
+      ],
+      "image": "img/anthelios-uvsport-pro-resistancia-protector-solar-stick-spf50-plus.png",
+      "alt": "Anthelios UVSPORT Pró-Resistancia Protector Solar Stick SPF50+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios-uvsport",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVSPORT",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios Dermo-Pediatrics Spray Invisible SPF50+",
+      "category": "sunscreen",
+      "family": "Anthelios Dermo-Pediatrics",
+      "description": "Spray solar infantil invisible con muy alta protección UVA/UVB para piel sensible de niños.",
+      "claims": [
+        "Protección SPF50+ de amplio espectro",
+        "Formato spray práctico para el cuerpo",
+        "Apto para piel sensible infantil"
+      ],
+      "image": "img/anthelios-dermo-pediatrics-spray-invisible-spf50-plus.png",
+      "alt": "Anthelios Dermo-Pediatrics Spray Invisible SPF50+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios-dermo-pediatrics",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios Dermo-Pediatrics",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios Spray Invisible SPF50+",
+      "category": "sunscreen",
+      "family": "Anthelios",
+      "description": "Spray solar invisible de cuerpo con muy alta protección UV y textura ligera.",
+      "claims": [
+        "Protección UVA/UVB muy alta",
+        "Textura no grasa y no pegajosa",
+        "Muy resistente al agua, sudor y arena"
+      ],
+      "image": "img/anthelios-spray-invisible-spf50-plus.png",
+      "alt": "Anthelios Spray Invisible SPF50+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios Bruma Invisible Anti-Brillos SPF50 Rostro",
+      "category": "sunscreen",
+      "family": "Anthelios",
+      "description": "Bruma facial solar invisible con acabado mate para piel sensible, mixta o grasa.",
+      "claims": [
+        "Protección UVA/UVB muy alta",
+        "Ayuda a controlar los brillos",
+        "Acabado invisible ultraligero"
+      ],
+      "image": "img/anthelios-bruma-invisible-anti-brillos-spf50-rostro.png",
+      "alt": "Anthelios Bruma Invisible Anti-Brillos SPF50 Rostro La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios Oil Correct SPF50+",
+      "category": "sunscreen",
+      "family": "Anthelios",
+      "description": "Fotoprotector facial diario para piel grasa con tendencia acneica, con activos correctores y acabado matificante.",
+      "claims": [
+        "Protección solar muy alta",
+        "Ayuda a controlar el brillo",
+        "Textura ligera para piel grasa"
+      ],
+      "image": "img/anthelios-oil-correct-spf50-plus.png",
+      "alt": "Anthelios Oil Correct SPF50+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios Post UV Loción After Sun",
+      "category": "treatment",
+      "family": "Anthelios",
+      "description": "Loción after sun hidratante y calmante para confort de la piel después de la exposición solar.",
+      "claims": [
+        "Calma la piel tras el sol",
+        "Ayuda a hidratar intensamente",
+        "Textura fresca y ligera"
+      ],
+      "image": "img/anthelios-post-uv-locion-after-sun.png",
+      "alt": "Anthelios Post UV Loción After Sun La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Anthelios Sensitive Areas Stick SPF50+",
+      "category": "sunscreen",
+      "family": "Anthelios",
+      "description": "Stick solar de muy alta protección para zonas sensibles y localizadas del rostro y cuerpo.",
+      "claims": [
+        "Protección SPF50+ localizada",
+        "Ideal para zonas sensibles",
+        "Formato práctico para reaplicar"
+      ],
+      "image": "img/anthelios-sensitive-areas-stick-spf50-plus.png",
+      "alt": "Anthelios Sensitive Areas Stick SPF50+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios UVMune 400 Dermo-Pediatrics Loción Hidratante SPF50+",
+      "category": "sunscreen",
+      "family": "Anthelios UVMune 400 Dermo-Pediatrics",
+      "description": "Loción solar infantil hidratante con protección UVA ultralarga para piel sensible o con tendencia atópica.",
+      "claims": [
+        "Protección UVA/UVB muy alta",
+        "Muy resistente al agua y al sudor",
+        "Probada bajo control pediátrico"
+      ],
+      "image": "img/anthelios-uvmune-400-dermo-pediatrics-locion-hidratante-spf50-plus.png",
+      "alt": "Anthelios UVMune 400 Dermo-Pediatrics Loción Hidratante SPF50+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios-uvmune-400-dermo-pediatrics",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVMune 400 Dermo-Pediatrics",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios UVMune 400 Dermo-Pediatrics Fluido Invisible SPF50+",
+      "category": "sunscreen",
+      "family": "Anthelios UVMune 400 Dermo-Pediatrics",
+      "description": "Fluido solar facial infantil ultrarresistente para piel sensible con tendencia atópica.",
+      "claims": [
+        "Protege frente a UVA ultralargos",
+        "Textura invisible para el rostro",
+        "Apto para piel sensible infantil"
+      ],
+      "image": "img/anthelios-uvmune-400-dermo-pediatrics-fluido-invisible-spf50-plus.png",
+      "alt": "Anthelios UVMune 400 Dermo-Pediatrics Fluido Invisible SPF50+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios-uvmune-400-dermo-pediatrics",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVMune 400 Dermo-Pediatrics",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios UVMune 400 Dermo-Pediatrics Spray Invisible SPF50+",
+      "category": "sunscreen",
+      "family": "Anthelios UVMune 400 Dermo-Pediatrics",
+      "description": "Spray solar infantil invisible con tecnología UVMune 400 para muy alta protección diaria.",
+      "claims": [
+        "Protección SPF50+ de amplio espectro",
+        "Muy resistente al agua y arena",
+        "Fórmula para niños con piel sensible"
+      ],
+      "image": "img/anthelios-uvmune-400-dermo-pediatrics-spray-invisible-spf50-plus.png",
+      "alt": "Anthelios UVMune 400 Dermo-Pediatrics Spray Invisible SPF50+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios-uvmune-400-dermo-pediatrics",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVMune 400 Dermo-Pediatrics",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios UVMune 400 Crema Hidratante SPF50+ Sin Perfume",
+      "category": "sunscreen",
+      "family": "Anthelios UVMune 400",
+      "description": "Crema solar facial hidratante sin perfume con muy alta protección UVA/UVB.",
+      "claims": [
+        "Protege frente a UVA ultralargos",
+        "Hidrata la piel sensible",
+        "Sin perfume y anti-picor en los ojos"
+      ],
+      "image": "img/anthelios-uvmune-400-crema-hidratante-spf50-plus-sin-perfume.png",
+      "alt": "Anthelios UVMune 400 Crema Hidratante SPF50+ Sin Perfume La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios-uvmune-400",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVMune 400",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios UVMune 400 Crema Hidratante SPF50+ Con Color",
+      "category": "sunscreen",
+      "family": "Anthelios UVMune 400",
+      "description": "Crema solar facial hidratante con color para unificar el tono y proteger la piel sensible.",
+      "claims": [
+        "Protección UVA/UVB muy alta",
+        "Acabado con color natural",
+        "Textura hidratante de uso diario"
+      ],
+      "image": "img/anthelios-uvmune-400-crema-hidratante-spf50-plus-con-color.png",
+      "alt": "Anthelios UVMune 400 Crema Hidratante SPF50+ Con Color La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios-uvmune-400",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVMune 400",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios UVMune 400 Fluido Invisible SPF50+ Sin Perfume",
+      "category": "sunscreen",
+      "family": "Anthelios UVMune 400",
+      "description": "Fluido solar facial invisible sin perfume con protección avanzada frente a UVA ultralargos.",
+      "claims": [
+        "Protección SPF50+ muy alta",
+        "Textura ultraligera invisible",
+        "Sin perfume para piel sensible"
+      ],
+      "image": "img/anthelios-uvmune-400-fluido-invisible-spf50-plus-sin-perfume.png",
+      "alt": "Anthelios UVMune 400 Fluido Invisible SPF50+ Sin Perfume La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios-uvmune-400",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVMune 400",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios UVMune 400 Fluido Invisible SPF50+ Con Color",
+      "category": "sunscreen",
+      "family": "Anthelios UVMune 400",
+      "description": "Fluido solar facial con color y protección UVMune 400 para uso diario en piel sensible.",
+      "claims": [
+        "Protege frente a UVA ultralargos",
+        "Unifica con cobertura ligera",
+        "Ultra resistente al agua y sudor"
+      ],
+      "image": "img/anthelios-uvmune-400-fluido-invisible-spf50-plus-con-color.png",
+      "alt": "Anthelios UVMune 400 Fluido Invisible SPF50+ Con Color La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios-uvmune-400",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVMune 400",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios UVMune 400 Oil Control Fluido SPF50+",
+      "category": "sunscreen",
+      "family": "Anthelios UVMune 400 Oil Control",
+      "description": "Fluido solar facial de muy alta protección con acabado matificante para piel grasa o con tendencia acneica.",
+      "claims": [
+        "Controla el brillo",
+        "Protección UVA/UVB muy alta",
+        "Textura ligera no grasa"
+      ],
+      "image": "img/anthelios-uvmune-400-oil-control-fluido-spf50-plus.png",
+      "alt": "Anthelios UVMune 400 Oil Control Fluido SPF50+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios-uvmune-400-oil-control",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVMune 400 Oil Control",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios UVMune 400 Oil Control Fluido SPF50+ Con Color",
+      "category": "sunscreen",
+      "family": "Anthelios UVMune 400 Oil Control",
+      "description": "Fluido solar facial oil control con color para proteger, matificar y unificar la piel.",
+      "claims": [
+        "Acabado mate con color",
+        "Protección UVA/UVB muy alta",
+        "Pensado para piel grasa"
+      ],
+      "image": "img/anthelios-uvmune-400-oil-control-fluido-spf50-plus-con-color.png",
+      "alt": "Anthelios UVMune 400 Oil Control Fluido SPF50+ Con Color La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios-uvmune-400-oil-control",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVMune 400 Oil Control",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios UVMune 400 Oil Control Gel-Crema SPF50+ Sin Perfume",
+      "category": "sunscreen",
+      "family": "Anthelios UVMune 400 Oil Control",
+      "description": "Gel-crema solar sin perfume con muy alta protección y acabado seco para piel grasa.",
+      "claims": [
+        "Efecto anti-brillos",
+        "Protección SPF50+ avanzada",
+        "Sin perfume y no graso"
+      ],
+      "image": "img/anthelios-uvmune-400-oil-control-gel-crema-spf50-plus-sin-perfume.png",
+      "alt": "Anthelios UVMune 400 Oil Control Gel-Crema SPF50+ Sin Perfume La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios-uvmune-400-oil-control",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVMune 400 Oil Control",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios UVMune 400 Oil Control Gel-Crema SPF50+ Con Color",
+      "category": "sunscreen",
+      "family": "Anthelios UVMune 400 Oil Control",
+      "description": "Gel-crema solar con color para piel grasa, con protección UVMune 400 y acabado matificante.",
+      "claims": [
+        "Matifica y unifica el tono",
+        "Protege frente a UVA ultralargos",
+        "Textura gel-crema ligera"
+      ],
+      "image": "img/anthelios-uvmune-400-oil-control-gel-crema-spf50-plus-con-color.png",
+      "alt": "Anthelios UVMune 400 Oil Control Gel-Crema SPF50+ Con Color La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios-uvmune-400-oil-control",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios UVMune 400 Oil Control",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Anthelios Loción Wet Skin SPF50+",
+      "category": "sunscreen",
+      "family": "Anthelios",
+      "description": "Loción solar de cuerpo con tecnología Wet Skin, eficaz incluso sobre piel húmeda.",
+      "claims": [
+        "Protección UVA/UVB muy alta",
+        "Eficaz sobre piel húmeda",
+        "Muy resistente al agua"
+      ],
+      "image": "img/anthelios-locion-wet-skin-spf50-plus.png",
+      "alt": "Anthelios Loción Wet Skin SPF50+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-anthelios",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Anthelios",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Posthelios Gel Fondant",
+      "category": "treatment",
+      "family": "Posthelios",
+      "description": "Gel after sun fresco y fundente para hidratar y calmar la piel después del sol.",
+      "claims": [
+        "Calma después de la exposición",
+        "Hidrata y refresca",
+        "Textura ligera de rápida absorción"
+      ],
+      "image": "img/posthelios-gel-fondant.png",
+      "alt": "Posthelios Gel Fondant La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-posthelios",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Posthelios",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Cicaplast B5 Serum",
+      "category": "serum",
+      "family": "Cicaplast",
+      "description": "Sérum reparador diario con vitamina B5 para reforzar la barrera cutánea y calmar la piel sensible.",
+      "claims": [
+        "Ayuda a reparar la barrera",
+        "Calma la piel sensible",
+        "Textura sérum ligera"
+      ],
+      "image": "img/cicaplast-b5-serum.png",
+      "alt": "Cicaplast B5 Serum La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-cicaplast",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Cicaplast",
+      "productType": "Sérum"
+    },
+    {
+      "name": "Cicaplast Baume B5+",
+      "category": "treatment",
+      "family": "Cicaplast",
+      "description": "Bálsamo multi-reparador para piel irritada o fragilizada, apto para rostro, cuerpo y labios.",
+      "claims": [
+        "Calma zonas irritadas",
+        "Ayuda a reparar la barrera cutánea",
+        "Apto para toda la familia"
+      ],
+      "image": "img/cicaplast-baume-b5-plus.png",
+      "alt": "Cicaplast Baume B5+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-cicaplast",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Cicaplast",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Cicaplast Baume B5 SPF50",
+      "category": "sunscreen",
+      "family": "Cicaplast",
+      "description": "Bálsamo reparador con protección solar SPF50 para piel fragilizada expuesta a radiación UV.",
+      "claims": [
+        "Repara y protege",
+        "Protección SPF50",
+        "Ayuda a prevenir marcas visibles"
+      ],
+      "image": "img/cicaplast-baume-b5-spf50.png",
+      "alt": "Cicaplast Baume B5 SPF50 La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-cicaplast",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Cicaplast",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Cicaplast Gel B5",
+      "category": "treatment",
+      "family": "Cicaplast",
+      "description": "Gel reparador pro-recuperación para masajear zonas fragilizadas de rostro y cuerpo.",
+      "claims": [
+        "Favorece la reparación cutánea",
+        "Textura gel no grasa",
+        "Apto tras procedimientos dermatológicos"
+      ],
+      "image": "img/cicaplast-gel-b5.png",
+      "alt": "Cicaplast Gel B5 La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-cicaplast",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Cicaplast",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Cicaplast Manos",
+      "category": "body",
+      "family": "Cicaplast",
+      "description": "Crema barrera reparadora para manos secas, dañadas o agrietadas por agresiones externas.",
+      "claims": [
+        "Repara manos secas",
+        "Protege como barrera",
+        "Textura confortable no pegajosa"
+      ],
+      "image": "img/cicaplast-manos.png",
+      "alt": "Cicaplast Manos La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-cicaplast",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Cicaplast",
+      "productType": "Cuerpo"
+    },
+    {
+      "name": "Cicaplast Lavant B5",
+      "category": "cleanser",
+      "family": "Cicaplast",
+      "description": "Gel limpiador espumoso ultra suave para rostro y cuerpo, formulado para piel frágil o irritada.",
+      "claims": [
+        "Limpia sin resecar",
+        "Calma la piel fragilizada",
+        "Apto para adultos, niños y bebés"
+      ],
+      "image": "img/cicaplast-lavant-b5.png",
+      "alt": "Cicaplast Lavant B5 La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-cicaplast",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Cicaplast",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Cicaplast Labios",
+      "category": "treatment",
+      "family": "Cicaplast",
+      "description": "Bálsamo reparador para labios secos, agrietados o irritados.",
+      "claims": [
+        "Repara labios secos",
+        "Protege frente a agresiones externas",
+        "Aporta confort inmediato"
+      ],
+      "image": "img/cicaplast-labios.png",
+      "alt": "Cicaplast Labios La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-cicaplast",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Cicaplast",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Effaclar AZ Gel-Crema",
+      "category": "treatment",
+      "family": "Effaclar",
+      "description": "Gel-crema anti-imperfecciones con ácido azelaico para piel grasa o con tendencia acneica.",
+      "claims": [
+        "Ayuda a reducir imperfecciones",
+        "Mejora la textura de la piel",
+        "Textura ligera tipo gel-crema"
+      ],
+      "image": "img/effaclar-az-gel-crema.png",
+      "alt": "Effaclar AZ Gel-Crema La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-effaclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Effaclar",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Effaclar Duo+M Parches",
+      "category": "treatment",
+      "family": "Effaclar",
+      "description": "Parches hidrocoloides anti-imperfecciones para granos localizados.",
+      "claims": [
+        "Protegen la imperfección",
+        "Absorben impurezas localizadas",
+        "Se mimetizan con la piel"
+      ],
+      "image": "img/effaclar-duo-plus-m-parches.png",
+      "alt": "Effaclar Duo+M Parches La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-effaclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Effaclar",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Effaclar Duo+M Unifiant",
+      "category": "treatment",
+      "family": "Effaclar",
+      "description": "Crema correctora anti-imperfecciones con color para piel grasa con tendencia acneica.",
+      "claims": [
+        "Reduce imperfecciones y marcas",
+        "Unifica el tono al instante",
+        "Hidrata durante 24 horas"
+      ],
+      "image": "img/effaclar-duo-plus-m-unifiant.png",
+      "alt": "Effaclar Duo+M Unifiant La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-effaclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Effaclar",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Effaclar Mat+",
+      "category": "moisturizer",
+      "family": "Effaclar",
+      "description": "Hidratante matificante para piel grasa con poros visibles y tendencia a brillos.",
+      "claims": [
+        "Matifica de forma duradera",
+        "Ayuda a reducir poros visibles",
+        "Hidrata durante 24 horas"
+      ],
+      "image": "img/effaclar-mat-plus.png",
+      "alt": "Effaclar Mat+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-effaclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Effaclar",
+      "productType": "Crema"
+    },
+    {
+      "name": "Effaclar A.I.",
+      "category": "treatment",
+      "family": "Effaclar",
+      "description": "Tratamiento corrector localizado para imperfecciones puntuales en piel grasa o acneica.",
+      "claims": [
+        "Actúa sobre imperfecciones localizadas",
+        "Ayuda a reducir rojeces",
+        "Favorece una piel más uniforme"
+      ],
+      "image": "img/effaclar-a-i.png",
+      "alt": "Effaclar A.I. La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-effaclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Effaclar",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Effaclar Loción Astringente",
+      "category": "treatment",
+      "family": "Effaclar",
+      "description": "Loción micro-exfoliante para piel grasa, formulada para ayudar a desobstruir poros.",
+      "claims": [
+        "Afina la textura de la piel",
+        "Ayuda a cerrar poros visibles",
+        "Efecto purificante"
+      ],
+      "image": "img/effaclar-locion-astringente.png",
+      "alt": "Effaclar Loción Astringente La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-effaclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Effaclar",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Effaclar Duo+M",
+      "category": "treatment",
+      "family": "Effaclar",
+      "description": "Tratamiento corrector de triple acción para piel grasa con tendencia acneica, marcas e imperfecciones.",
+      "claims": [
+        "Reduce imperfecciones visibles",
+        "Ayuda contra marcas post-acné",
+        "Hidrata sin sensación grasa"
+      ],
+      "image": "img/effaclar-duo-plus-m.png",
+      "alt": "Effaclar Duo+M La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-effaclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Effaclar",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Effaclar Duo+ SPF30",
+      "category": "sunscreen",
+      "family": "Effaclar",
+      "description": "Tratamiento anti-imperfecciones con protección SPF30 para piel grasa sensible.",
+      "claims": [
+        "Corrige imperfecciones",
+        "Ayuda a prevenir marcas",
+        "Protección diaria SPF30"
+      ],
+      "image": "img/effaclar-duo-plus-spf30.png",
+      "alt": "Effaclar Duo+ SPF30 La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-effaclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Effaclar",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Effaclar Gel Limpiador Purificante +M Ecorecarga",
+      "category": "cleanser",
+      "family": "Effaclar",
+      "description": "Recarga eco-sostenible del gel limpiador purificante +M para piel grasa con tendencia acneica.",
+      "claims": [
+        "Limpia impurezas y sebo",
+        "Ayuda a reducir imperfecciones",
+        "Formato recarga con menos plástico"
+      ],
+      "image": "img/effaclar-gel-limpiador-purificante-plus-m-ecorecarga.png",
+      "alt": "Effaclar Gel Limpiador Purificante +M Ecorecarga La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-effaclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Effaclar",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Effaclar H Iso-Biome",
+      "category": "moisturizer",
+      "family": "Effaclar",
+      "description": "Cuidado hidratante compensador para piel grasa fragilizada por tratamientos desecantes.",
+      "claims": [
+        "Calma la sensación de sequedad",
+        "Hidrata sin engrasar",
+        "Ayuda a reequilibrar el microbioma"
+      ],
+      "image": "img/effaclar-h-iso-biome.png",
+      "alt": "Effaclar H Iso-Biome La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-effaclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Effaclar",
+      "productType": "Crema"
+    },
+    {
+      "name": "Effaclar H Iso-Biome Crema Limpiadora",
+      "category": "cleanser",
+      "family": "Effaclar",
+      "description": "Crema limpiadora calmante para rostro y cuerpo, ideal para piel acneica fragilizada.",
+      "claims": [
+        "Limpia suavemente",
+        "Calma y aporta confort",
+        "Bien tolerada con tratamientos desecantes"
+      ],
+      "image": "img/effaclar-h-iso-biome-crema-limpiadora.png",
+      "alt": "Effaclar H Iso-Biome Crema Limpiadora La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-effaclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Effaclar",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Effaclar K+",
+      "category": "treatment",
+      "family": "Effaclar",
+      "description": "Cuidado renovador para piel grasa que ayuda a mejorar la textura y reducir puntos negros.",
+      "claims": [
+        "Renueva la textura de la piel",
+        "Ayuda a desobstruir poros",
+        "Controla el brillo"
+      ],
+      "image": "img/effaclar-k-plus.png",
+      "alt": "Effaclar K+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-effaclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Effaclar",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Effaclar Gel Purificante Micro-Exfoliante",
+      "category": "cleanser",
+      "family": "Effaclar",
+      "description": "Gel limpiador micro-exfoliante para piel grasa con imperfecciones persistentes y poros obstruidos.",
+      "claims": [
+        "Purifica intensamente",
+        "Desobstruye los poros",
+        "Ayuda a reducir puntos negros"
+      ],
+      "image": "img/effaclar-gel-purificante-micro-exfoliante.png",
+      "alt": "Effaclar Gel Purificante Micro-Exfoliante La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-effaclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Effaclar",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Effaclar Gel Limpiador Purificante +M",
+      "category": "cleanser",
+      "family": "Effaclar",
+      "description": "Gel espumoso purificante con Phylobioma para piel grasa o con tendencia acneica.",
+      "claims": [
+        "Elimina impurezas y sebo",
+        "Mantiene el equilibrio del pH",
+        "Deja la piel fresca"
+      ],
+      "image": "img/effaclar-gel-limpiador-purificante-plus-m.png",
+      "alt": "Effaclar Gel Limpiador Purificante +M La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-effaclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Effaclar",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Effaclar Serum Ultra Concentrado",
+      "category": "serum",
+      "family": "Effaclar",
+      "description": "Sérum renovador concentrado para piel adulta con imperfecciones, poros y marcas.",
+      "claims": [
+        "Ayuda a reducir imperfecciones",
+        "Afina la textura de la piel",
+        "Acción renovadora nocturna"
+      ],
+      "image": "img/effaclar-serum-ultra-concentrado.png",
+      "alt": "Effaclar Serum Ultra Concentrado La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-effaclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Effaclar",
+      "productType": "Sérum"
+    },
+    {
+      "name": "Hyalu B5 Suractivated Serum",
+      "category": "serum",
+      "family": "Hyalu B5",
+      "description": "Sérum antiarrugas con ácido hialurónico y vitamina B5 para hidratar y rellenar la piel sensible.",
+      "claims": [
+        "Rellena e hidrata",
+        "Ayuda a suavizar arrugas",
+        "Aporta elasticidad"
+      ],
+      "image": "img/hyalu-b5-suractivated-serum.png",
+      "alt": "Hyalu B5 Suractivated Serum La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-hyalu-b5",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Hyalu B5",
+      "productType": "Sérum"
+    },
+    {
+      "name": "Hyalu B5 Suractivated Crema",
+      "category": "moisturizer",
+      "family": "Hyalu B5",
+      "description": "Crema hidratante antiedad con ácido hialurónico para piel sensible con pérdida de volumen.",
+      "claims": [
+        "Hidrata intensamente",
+        "Ayuda a rellenar la piel",
+        "Refuerza la barrera cutánea"
+      ],
+      "image": "img/hyalu-b5-suractivated-crema.png",
+      "alt": "Hyalu B5 Suractivated Crema La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-hyalu-b5",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Hyalu B5",
+      "productType": "Crema"
+    },
+    {
+      "name": "Hyalu B5 Suractivated Crema Recarga",
+      "category": "moisturizer",
+      "family": "Hyalu B5",
+      "description": "Recarga de la crema Hyalu B5 Suractivated para una rutina hidratante antiedad más sostenible.",
+      "claims": [
+        "Hidrata y rellena",
+        "Mantiene la rutina antiedad",
+        "Formato recarga práctico"
+      ],
+      "image": "img/hyalu-b5-suractivated-crema-recarga.png",
+      "alt": "Hyalu B5 Suractivated Crema Recarga La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-hyalu-b5",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Hyalu B5",
+      "productType": "Crema"
+    },
+    {
+      "name": "Hyalu B5 Suractivated Crema SPF30",
+      "category": "sunscreen",
+      "family": "Hyalu B5",
+      "description": "Crema hidratante antiedad con SPF30 para hidratar, rellenar y proteger la piel sensible.",
+      "claims": [
+        "Hidrata con ácido hialurónico",
+        "Ayuda a suavizar arrugas",
+        "Protección diaria SPF30"
+      ],
+      "image": "img/hyalu-b5-suractivated-crema-spf30.png",
+      "alt": "Hyalu B5 Suractivated Crema SPF30 La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-hyalu-b5",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Hyalu B5",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Hyalu B5 Suractivated Crema SPF30 Recarga",
+      "category": "sunscreen",
+      "family": "Hyalu B5",
+      "description": "Recarga de crema hidratante Hyalu B5 Suractivated SPF30 para protección diaria y acción antiedad.",
+      "claims": [
+        "Protección SPF30",
+        "Hidrata y rellena la piel",
+        "Formato recarga sostenible"
+      ],
+      "image": "img/hyalu-b5-suractivated-crema-spf30-recarga.png",
+      "alt": "Hyalu B5 Suractivated Crema SPF30 Recarga La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-hyalu-b5",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Hyalu B5",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Hyalu B5 Aquagel SPF30",
+      "category": "sunscreen",
+      "family": "Hyalu B5",
+      "description": "Gel hidratante fresco con protección SPF30 para una piel más luminosa y confortable.",
+      "claims": [
+        "Hidrata intensamente",
+        "Protección diaria SPF30",
+        "Textura aquagel fresca"
+      ],
+      "image": "img/hyalu-b5-aquagel-spf30.png",
+      "alt": "Hyalu B5 Aquagel SPF30 La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-hyalu-b5",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Hyalu B5",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Hyalu B5 Crema",
+      "category": "moisturizer",
+      "family": "Hyalu B5",
+      "description": "Crema antiarrugas reparadora con ácido hialurónico y vitamina B5 para piel sensible.",
+      "claims": [
+        "Rellena la piel",
+        "Ayuda a reparar la barrera",
+        "Mejora la elasticidad"
+      ],
+      "image": "img/hyalu-b5-crema.png",
+      "alt": "Hyalu B5 Crema La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-hyalu-b5",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Hyalu B5",
+      "productType": "Crema"
+    },
+    {
+      "name": "Hyalu B5 Ojos",
+      "category": "treatment",
+      "family": "Hyalu B5",
+      "description": "Concentrado antiarrugas para el contorno de ojos sensible, con ácido hialurónico y vitamina B5.",
+      "claims": [
+        "Suaviza líneas de expresión",
+        "Hidrata el contorno de ojos",
+        "Ayuda a reducir signos de cansancio"
+      ],
+      "image": "img/hyalu-b5-ojos.png",
+      "alt": "Hyalu B5 Ojos La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-hyalu-b5",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Hyalu B5",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Hydraphase HA Ojos",
+      "category": "treatment",
+      "family": "Hydraphase HA",
+      "description": "Tratamiento hidratante para el contorno de ojos sensible y deshidratado.",
+      "claims": [
+        "Hidrata el contorno de ojos",
+        "Ayuda a reducir bolsas por deshidratación",
+        "Aporta sensación de frescor"
+      ],
+      "image": "img/hydraphase-ha-ojos.png",
+      "alt": "Hydraphase HA Ojos La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-hydraphase-ha",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Hydraphase HA",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Hydraphase HA Ligera",
+      "category": "moisturizer",
+      "family": "Hydraphase HA",
+      "description": "Crema hidratante diaria ligera con ácido hialurónico para piel normal a seca sensible.",
+      "claims": [
+        "Hidratación intensa 72 horas",
+        "Textura gel-crema ligera",
+        "Aporta luminosidad"
+      ],
+      "image": "img/hydraphase-ha-ligera.png",
+      "alt": "Hydraphase HA Ligera La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-hydraphase-ha",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Hydraphase HA",
+      "productType": "Crema"
+    },
+    {
+      "name": "Hydraphase HA Rica",
+      "category": "moisturizer",
+      "family": "Hydraphase HA",
+      "description": "Crema hidratante rica con ácido hialurónico para piel seca a muy seca sensible.",
+      "claims": [
+        "Hidratación intensa 72 horas",
+        "Confort para piel seca",
+        "Textura rica no pegajosa"
+      ],
+      "image": "img/hydraphase-ha-rica.png",
+      "alt": "Hydraphase HA Rica La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-hydraphase-ha",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Hydraphase HA",
+      "productType": "Crema"
+    },
+    {
+      "name": "Hydraphase HA UV SPF25 Ligera",
+      "category": "sunscreen",
+      "family": "Hydraphase HA",
+      "description": "Hidratante ligera con ácido hialurónico y protección SPF25 para piel sensible deshidratada.",
+      "claims": [
+        "Hidrata durante 72 horas",
+        "Protección UVA/UVB SPF25",
+        "Ilumina la piel"
+      ],
+      "image": "img/hydraphase-ha-uv-spf25-ligera.png",
+      "alt": "Hydraphase HA UV SPF25 Ligera La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-hydraphase-ha",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Hydraphase HA",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Hydraphase HA UV SPF25 Rica",
+      "category": "sunscreen",
+      "family": "Hydraphase HA",
+      "description": "Hidratante rica con ácido hialurónico y protección SPF25 para piel sensible seca.",
+      "claims": [
+        "Hidratación intensa",
+        "Protección UVA/UVB SPF25",
+        "Aporta confort y suavidad"
+      ],
+      "image": "img/hydraphase-ha-uv-spf25-rica.png",
+      "alt": "Hydraphase HA UV SPF25 Rica La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-hydraphase-ha",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Hydraphase HA",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Lipikar Baume AP+MAX",
+      "category": "body",
+      "family": "Lipikar",
+      "description": "Bálsamo relipidizante de triple acción para piel muy seca o con tendencia atópica.",
+      "claims": [
+        "Calma el picor por sequedad",
+        "Alivio prolongado 72 horas",
+        "Apto para toda la familia"
+      ],
+      "image": "img/lipikar-baume-ap-plus-max.png",
+      "alt": "Lipikar Baume AP+MAX La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-lipikar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Lipikar",
+      "productType": "Cuerpo"
+    },
+    {
+      "name": "Lipikar Gel Lavant Refill",
+      "category": "cleanser",
+      "family": "Lipikar",
+      "description": "Recarga de gel lavante suave para la higiene diaria de piel sensible y seca.",
+      "claims": [
+        "Limpia suavemente",
+        "Respeta la piel sensible",
+        "Formato refill práctico"
+      ],
+      "image": "img/lipikar-gel-lavant-refill.png",
+      "alt": "Lipikar Gel Lavant Refill La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-lipikar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Lipikar",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Lipikar Aceite Lavante AP+",
+      "category": "cleanser",
+      "family": "Lipikar",
+      "description": "Aceite limpiador nutritivo anti-irritación para piel muy seca o con tendencia atópica.",
+      "claims": [
+        "Limpia sin resecar",
+        "Ayuda a reducir el picor",
+        "Protege frente al agua dura"
+      ],
+      "image": "img/lipikar-aceite-lavante-ap-plus.png",
+      "alt": "Lipikar Aceite Lavante AP+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-lipikar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Lipikar",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Lipikar Baume Light AP+M",
+      "category": "body",
+      "family": "Lipikar",
+      "description": "Bálsamo corporal ligero de triple eficacia para piel seca con tendencia atópica.",
+      "claims": [
+        "Calma inmediatamente",
+        "Ayuda contra el picor",
+        "Textura ligera de rápida absorción"
+      ],
+      "image": "img/lipikar-baume-light-ap-plus-m.png",
+      "alt": "Lipikar Baume Light AP+M La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-lipikar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Lipikar",
+      "productType": "Cuerpo"
+    },
+    {
+      "name": "Lipikar Aceite Lavante AP+ Refill Eco-Sostenible",
+      "category": "cleanser",
+      "family": "Lipikar",
+      "description": "Recarga eco-sostenible del aceite lavante AP+ para piel muy seca y sensible.",
+      "claims": [
+        "Limpia y nutre la piel",
+        "Reduce sensación de irritación",
+        "Formato con menos plástico"
+      ],
+      "image": "img/lipikar-aceite-lavante-ap-plus-refill-eco-sostenible.png",
+      "alt": "Lipikar Aceite Lavante AP+ Refill Eco-Sostenible La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-lipikar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Lipikar",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Lipikar Eczema Med",
+      "category": "treatment",
+      "family": "Lipikar",
+      "description": "Dispositivo médico para aliviar síntomas del eczema y restaurar el confort cutáneo.",
+      "claims": [
+        "Ayuda a calmar el eczema",
+        "Reduce picor y rojeces",
+        "Impulsado por ciencia del microbioma"
+      ],
+      "image": "img/lipikar-eczema-med.png",
+      "alt": "Lipikar Eczema Med La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-lipikar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Lipikar",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Lipikar Fluido",
+      "category": "body",
+      "family": "Lipikar",
+      "description": "Fluido hidratante corporal y facial para piel sensible, seca o delicada.",
+      "claims": [
+        "Hidrata y protege",
+        "Calma la piel sensible",
+        "Textura fluida ligera"
+      ],
+      "image": "img/lipikar-fluido.png",
+      "alt": "Lipikar Fluido La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-lipikar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Lipikar",
+      "productType": "Cuerpo"
+    },
+    {
+      "name": "Lipikar Gel de Ducha",
+      "category": "cleanser",
+      "family": "Lipikar",
+      "description": "Gel de ducha suave para limpiar piel sensible y seca sin alterar su confort.",
+      "claims": [
+        "Limpia con suavidad",
+        "Respeta la barrera cutánea",
+        "Apto para uso diario"
+      ],
+      "image": "img/lipikar-gel-de-ducha.png",
+      "alt": "Lipikar Gel de Ducha La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-lipikar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Lipikar",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Lipikar Gel Urea 30%",
+      "category": "body",
+      "family": "Lipikar",
+      "description": "Cuidado intensivo con 30% de urea para zonas localizadas extremadamente secas, ásperas o engrosadas.",
+      "claims": [
+        "Suaviza asperezas",
+        "Hidrata hasta 48 horas",
+        "Calma de forma duradera"
+      ],
+      "image": "img/lipikar-gel-urea-30.png",
+      "alt": "Lipikar Gel Urea 30% La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-lipikar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Lipikar",
+      "productType": "Cuerpo"
+    },
+    {
+      "name": "Lipikar Leche Hidratante",
+      "category": "body",
+      "family": "Lipikar",
+      "description": "Leche corporal reponedora de lípidos para piel seca y sensible.",
+      "claims": [
+        "Nutre la piel seca",
+        "Restaura el confort",
+        "Textura leche de fácil aplicación"
+      ],
+      "image": "img/lipikar-leche-hidratante.png",
+      "alt": "Lipikar Leche Hidratante La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-lipikar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Lipikar",
+      "productType": "Cuerpo"
+    },
+    {
+      "name": "Lipikar Lait Urea 10%",
+      "category": "body",
+      "family": "Lipikar",
+      "description": "Loción corporal con urea al 10% para piel áspera, muy seca o descamada.",
+      "claims": [
+        "Reduce sequedad y descamación",
+        "Suaviza la textura",
+        "Hidratación 48 horas"
+      ],
+      "image": "img/lipikar-lait-urea-10.png",
+      "alt": "Lipikar Lait Urea 10% La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-lipikar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Lipikar",
+      "productType": "Cuerpo"
+    },
+    {
+      "name": "Lipikar Pain Surgras",
+      "category": "cleanser",
+      "family": "Lipikar",
+      "description": "Limpiador en barra enriquecido para rostro y cuerpo, indicado en piel seca y sensible.",
+      "claims": [
+        "Limpia sin resecar",
+        "Aporta confort diario",
+        "Formato barra para rostro y cuerpo"
+      ],
+      "image": "img/lipikar-pain-surgras.png",
+      "alt": "Lipikar Pain Surgras La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-lipikar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Lipikar",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Lipikar Syndet AP+ Refill Eco-Sostenible",
+      "category": "cleanser",
+      "family": "Lipikar",
+      "description": "Recarga eco-sostenible de crema limpiadora ultrasuave para piel con tendencia al eczema.",
+      "claims": [
+        "Calma desde la ducha",
+        "Hidrata y reduce sequedad",
+        "Formato refill eco-sostenible"
+      ],
+      "image": "img/lipikar-syndet-ap-plus-refill-eco-sostenible.png",
+      "alt": "Lipikar Syndet AP+ Refill Eco-Sostenible La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-lipikar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Lipikar",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Lipikar Surgras",
+      "category": "cleanser",
+      "family": "Lipikar",
+      "description": "Crema de ducha concentrada antisequedad para rostro y cuerpo.",
+      "claims": [
+        "Limpia suavemente",
+        "Ayuda a preservar la barrera cutánea",
+        "Aporta confort a piel seca"
+      ],
+      "image": "img/lipikar-surgras.png",
+      "alt": "Lipikar Surgras La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-lipikar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Lipikar",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Lipikar Syndet AP+",
+      "category": "cleanser",
+      "family": "Lipikar",
+      "description": "Crema limpiadora ultrasuave sin perfume para piel sensible con tendencia atópica.",
+      "claims": [
+        "Limpia sin resecar",
+        "Calma el picor por sequedad",
+        "Apta para bebés, niños y adultos"
+      ],
+      "image": "img/lipikar-syndet-ap-plus.png",
+      "alt": "Lipikar Syndet AP+ La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-lipikar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Lipikar",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Mela B3 Gel Limpiador Facial Exfoliante Antimanchas",
+      "category": "cleanser",
+      "family": "Mela B3",
+      "description": "Gel limpiador micro-exfoliante con Melasyl y niacinamida para revelar un tono más uniforme.",
+      "claims": [
+        "Purifica y renueva la piel",
+        "Ayuda a unificar el tono",
+        "Pensado para manchas visibles"
+      ],
+      "image": "img/mela-b3-gel-limpiador-facial-exfoliante-antimanchas.png",
+      "alt": "Mela B3 Gel Limpiador Facial Exfoliante Antimanchas La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-mela-b3",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Mela B3",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Mela B3 Sérum Despigmentante con Niacinamida",
+      "category": "serum",
+      "family": "Mela B3",
+      "description": "Sérum intensivo antimanchas con Melasyl y 10% de niacinamida para tono irregular.",
+      "claims": [
+        "Corrige manchas persistentes",
+        "Unifica el tono",
+        "Ayuda a prevenir la reaparición"
+      ],
+      "image": "img/mela-b3-serum-despigmentante-con-niacinamida.png",
+      "alt": "Mela B3 Sérum Despigmentante con Niacinamida La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-mela-b3",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Mela B3",
+      "productType": "Sérum"
+    },
+    {
+      "name": "Mela B3 Crema Antimanchas SPF30 con Niacinamida",
+      "category": "sunscreen",
+      "family": "Mela B3",
+      "description": "Crema diaria antimanchas con SPF30, Melasyl y niacinamida para proteger y corregir el tono.",
+      "claims": [
+        "Protección diaria SPF30",
+        "Ayuda a corregir manchas",
+        "Mejora la luminosidad"
+      ],
+      "image": "img/mela-b3-crema-antimanchas-spf30-con-niacinamida.png",
+      "alt": "Mela B3 Crema Antimanchas SPF30 con Niacinamida La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-mela-b3",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Mela B3",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Pigmentclar Ojos",
+      "category": "treatment",
+      "family": "Pigmentclar",
+      "description": "Corrector de ojos para ayudar a reducir la apariencia de ojeras y tono apagado.",
+      "claims": [
+        "Ilumina el contorno de ojos",
+        "Ayuda a reducir ojeras visibles",
+        "Textura fresca y ligera"
+      ],
+      "image": "img/pigmentclar-ojos.png",
+      "alt": "Pigmentclar Ojos La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-pigmentclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Pigmentclar",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Pigmentclar UV SPF30",
+      "category": "sunscreen",
+      "family": "Pigmentclar",
+      "description": "Cuidado diario antimanchas con protección SPF30 para ayudar a unificar el tono.",
+      "claims": [
+        "Ayuda a corregir manchas",
+        "Protección UV diaria",
+        "Unifica la luminosidad"
+      ],
+      "image": "img/pigmentclar-uv-spf30.png",
+      "alt": "Pigmentclar UV SPF30 La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-pigmentclar",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Pigmentclar",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Nutritic Intense",
+      "category": "moisturizer",
+      "family": "Nutritic",
+      "description": "Crema nutritiva reconstituyente para piel seca con sensación de tirantez o incomodidad.",
+      "claims": [
+        "Nutre en profundidad",
+        "Aporta confort duradero",
+        "Textura envolvente ligera"
+      ],
+      "image": "img/nutritic-intense.png",
+      "alt": "Nutritic Intense La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-nutritic",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Nutritic",
+      "productType": "Crema"
+    },
+    {
+      "name": "Nutritic Intense Rica",
+      "category": "moisturizer",
+      "family": "Nutritic",
+      "description": "Crema nutritiva rica para piel muy seca, sensible o con falta de confort.",
+      "claims": [
+        "Nutrición intensa",
+        "Calma la tirantez",
+        "Textura rica y confortable"
+      ],
+      "image": "img/nutritic-intense-rica.png",
+      "alt": "Nutritic Intense Rica La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-nutritic",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Nutritic",
+      "productType": "Crema"
+    },
+    {
+      "name": "Nutritic Labios",
+      "category": "treatment",
+      "family": "Nutritic",
+      "description": "Tratamiento nutritivo para labios secos o sensibles con sensación de incomodidad.",
+      "claims": [
+        "Nutre labios secos",
+        "Aporta suavidad",
+        "Ayuda a reparar la barrera"
+      ],
+      "image": "img/nutritic-labios.png",
+      "alt": "Nutritic Labios La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-nutritic",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Nutritic",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Desmaquillante de Ojos Waterproof",
+      "category": "cleanser",
+      "family": "Physiological",
+      "description": "Desmaquillante bifásico para retirar maquillaje resistente al agua en ojos sensibles.",
+      "claims": [
+        "Elimina maquillaje waterproof",
+        "Apto para ojos sensibles",
+        "No requiere frotar en exceso"
+      ],
+      "image": "img/desmaquillante-de-ojos-waterproof.png",
+      "alt": "Desmaquillante de Ojos Waterproof La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-physiological",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Physiological",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Loción Calmante",
+      "category": "treatment",
+      "family": "Physiological",
+      "description": "Loción tonificante y calmante para piel sensible, ideal después de la limpieza.",
+      "claims": [
+        "Calma la piel",
+        "Tonifica y purifica",
+        "Respeta el equilibrio fisiológico"
+      ],
+      "image": "img/locion-calmante.png",
+      "alt": "Loción Calmante La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-physiological",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Physiological",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Espuma Micelar",
+      "category": "cleanser",
+      "family": "Physiological",
+      "description": "Espuma de agua micelar limpiadora y desmaquillante para piel sensible.",
+      "claims": [
+        "Limpia suavemente",
+        "Desmaquilla rostro y ojos",
+        "Respeta el equilibrio cutáneo"
+      ],
+      "image": "img/espuma-micelar.png",
+      "alt": "Espuma Micelar La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-physiological",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Physiological",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Retinol B3 Serum",
+      "category": "serum",
+      "family": "Retinol B3",
+      "description": "Sérum antiedad con retinol y vitamina B3 para arrugas, textura irregular y tono apagado.",
+      "claims": [
+        "Suaviza arrugas",
+        "Mejora la textura de la piel",
+        "Formulado para piel sensible"
+      ],
+      "image": "img/retinol-b3-serum.png",
+      "alt": "Retinol B3 Serum La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-retinol-b3",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Retinol B3",
+      "productType": "Sérum"
+    },
+    {
+      "name": "Redermic Retinol Concentrado",
+      "category": "treatment",
+      "family": "Retinol",
+      "description": "Tratamiento intensivo con retinol puro y de liberación progresiva para signos de edad.",
+      "claims": [
+        "Corrige arrugas profundas",
+        "Renueva la textura",
+        "Respeta la tolerancia cutánea"
+      ],
+      "image": "img/redermic-retinol-concentrado.png",
+      "alt": "Redermic Retinol Concentrado La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-retinol",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Retinol",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Redermic Retinol Ojos",
+      "category": "treatment",
+      "family": "Retinol",
+      "description": "Cuidado con retinol para el contorno de ojos sensible con arrugas y signos de fatiga.",
+      "claims": [
+        "Suaviza arrugas del contorno",
+        "Ayuda a mejorar firmeza",
+        "Adaptado a ojos sensibles"
+      ],
+      "image": "img/redermic-retinol-ojos.png",
+      "alt": "Redermic Retinol Ojos La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-retinol",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Retinol",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Toleriane Crema Limpiadora",
+      "category": "cleanser",
+      "family": "Toleriane",
+      "description": "Limpiador diario anti-sequedad para piel normal a sensible, con textura cremosa.",
+      "claims": [
+        "Limpia y desmaquilla",
+        "Respeta la barrera cutánea",
+        "Deja la piel calmada"
+      ],
+      "image": "img/toleriane-crema-limpiadora.png",
+      "alt": "Toleriane Crema Limpiadora La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Toleriane Dermallergo Crema",
+      "category": "moisturizer",
+      "family": "Toleriane Dermallergo",
+      "description": "Hidratante diaria para piel ultra sensible o con tendencia alérgica, seca a muy seca.",
+      "claims": [
+        "Calma irritaciones",
+        "Hidrata durante 48 horas",
+        "Ayuda a reparar la barrera cutánea"
+      ],
+      "image": "img/toleriane-dermallergo-crema.png",
+      "alt": "Toleriane Dermallergo Crema La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-dermallergo",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Dermallergo",
+      "productType": "Crema"
+    },
+    {
+      "name": "Toleriane Dermallergo Ojos",
+      "category": "treatment",
+      "family": "Toleriane Dermallergo",
+      "description": "Crema hidratante reparadora para contorno de ojos sensible o con tendencia al eczema palpebral.",
+      "claims": [
+        "Calma el contorno de ojos",
+        "Hidrata durante 48 horas",
+        "Testada oftalmológicamente"
+      ],
+      "image": "img/toleriane-dermallergo-ojos.png",
+      "alt": "Toleriane Dermallergo Ojos La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-dermallergo",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Dermallergo",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Toleriane Dermallergo Fluido",
+      "category": "moisturizer",
+      "family": "Toleriane Dermallergo",
+      "description": "Fluido hidratante diario para piel sensible mixta o grasa con tendencia alérgica.",
+      "claims": [
+        "Hidrata al instante",
+        "Calma irritaciones cutáneas",
+        "Textura ligera para piel mixta"
+      ],
+      "image": "img/toleriane-dermallergo-fluido.png",
+      "alt": "Toleriane Dermallergo Fluido La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-dermallergo",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Dermallergo",
+      "productType": "Crema"
+    },
+    {
+      "name": "Toleriane Dermallergo Noche",
+      "category": "moisturizer",
+      "family": "Toleriane Dermallergo",
+      "description": "Cuidado nocturno reparador para piel sensible, ultra sensible o con tendencia alérgica.",
+      "claims": [
+        "Calma durante la noche",
+        "Ayuda a reparar la barrera",
+        "Aporta confort al despertar"
+      ],
+      "image": "img/toleriane-dermallergo-noche.png",
+      "alt": "Toleriane Dermallergo Noche La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-dermallergo",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Dermallergo",
+      "productType": "Crema"
+    },
+    {
+      "name": "Toleriane Dermolimpiador",
+      "category": "cleanser",
+      "family": "Toleriane",
+      "description": "Limpiador y desmaquillante fluido de alta tolerancia para piel sensible o intolerante.",
+      "claims": [
+        "Limpia sin irritar",
+        "Desmaquilla con suavidad",
+        "Puede usarse sin aclarado"
+      ],
+      "image": "img/toleriane-dermolimpiador.png",
+      "alt": "Toleriane Dermolimpiador La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Toleriane Gel Espumoso Doble Limpiador Hidratante Purificante",
+      "category": "cleanser",
+      "family": "Toleriane",
+      "description": "Gel espumoso suave de doble limpieza para piel sensible y ultrasensible.",
+      "claims": [
+        "Elimina maquillaje e impurezas",
+        "Mantiene la hidratación natural",
+        "Deja la piel fresca y confortable"
+      ],
+      "image": "img/toleriane-gel-espumoso-doble-limpiador-hidratante-purificante.png",
+      "alt": "Toleriane Gel Espumoso Doble Limpiador Hidratante Purificante La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Toleriane Kerium DS Concentrado",
+      "category": "treatment",
+      "family": "Toleriane Kerium DS",
+      "description": "Concentrado calmante antidescamación para zonas enrojecidas, con picor o descamación.",
+      "claims": [
+        "Reduce descamación visible",
+        "Calma rojeces y picor",
+        "Ayuda contra la reaparición"
+      ],
+      "image": "img/toleriane-kerium-ds-concentrado.png",
+      "alt": "Toleriane Kerium DS Concentrado La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-kerium-ds",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Kerium DS",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Toleriane Rosaliac AR Concentrado",
+      "category": "serum",
+      "family": "Toleriane Rosaliac",
+      "description": "Concentrado anti-rojeces para piel sensible con tendencia a rosácea.",
+      "claims": [
+        "Reduce rojeces visibles",
+        "Calma la reactividad",
+        "Refuerza la barrera cutánea"
+      ],
+      "image": "img/toleriane-rosaliac-ar-concentrado.png",
+      "alt": "Toleriane Rosaliac AR Concentrado La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-rosaliac",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Rosaliac",
+      "productType": "Sérum"
+    },
+    {
+      "name": "Toleriane Rosaliac AR SPF30",
+      "category": "sunscreen",
+      "family": "Toleriane Rosaliac",
+      "description": "Cuidado hidratante anti-rojeces con protección SPF30 para piel sensible con tendencia a rosácea.",
+      "claims": [
+        "Reduce la sensación de ardor",
+        "Protege frente a UVA y UVB",
+        "Textura ligera no grasa"
+      ],
+      "image": "img/toleriane-rosaliac-ar-spf30.png",
+      "alt": "Toleriane Rosaliac AR SPF30 La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-rosaliac",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Rosaliac",
+      "productType": "Protector solar"
+    },
+    {
+      "name": "Toleriane Rosaliac Gel Micelar Desmaquillante",
+      "category": "cleanser",
+      "family": "Toleriane Rosaliac",
+      "description": "Gel micelar desmaquillante para piel sensible, delicada y reactiva con tendencia al enrojecimiento.",
+      "claims": [
+        "Limpia sin aclarado",
+        "Aporta frescor inmediato",
+        "Sin perfume e hipoalergénico"
+      ],
+      "image": "img/toleriane-rosaliac-gel-micelar-desmaquillante.png",
+      "alt": "Toleriane Rosaliac Gel Micelar Desmaquillante La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-rosaliac",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Rosaliac",
+      "productType": "Limpiador"
+    },
+    {
+      "name": "Toleriane Sensitive Crema",
+      "category": "moisturizer",
+      "family": "Toleriane Sensitive",
+      "description": "Hidratante facial prebiótico que calma, protege e hidrata la piel sensible.",
+      "claims": [
+        "Hidratación intensa 48 horas",
+        "Calma la sensibilidad",
+        "Ayuda a reparar la barrera"
+      ],
+      "image": "img/toleriane-sensitive-crema.png",
+      "alt": "Toleriane Sensitive Crema La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-sensitive",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Sensitive",
+      "productType": "Crema"
+    },
+    {
+      "name": "Toleriane Sensitive Fluido",
+      "category": "moisturizer",
+      "family": "Toleriane Sensitive",
+      "description": "Fluido hidratante prebiótico ligero para piel sensible normal a mixta.",
+      "claims": [
+        "Hidrata sin sensación pesada",
+        "Calma la piel sensible",
+        "Refuerza la barrera cutánea"
+      ],
+      "image": "img/toleriane-sensitive-fluido.png",
+      "alt": "Toleriane Sensitive Fluido La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-sensitive",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Sensitive",
+      "productType": "Crema"
+    },
+    {
+      "name": "Toleriane Sensitive Rica",
+      "category": "moisturizer",
+      "family": "Toleriane Sensitive",
+      "description": "Crema hidratante rica y calmante para piel sensible seca.",
+      "claims": [
+        "Hidrata intensamente",
+        "Calma tirantez y rojeces",
+        "Textura rica confortable"
+      ],
+      "image": "img/toleriane-sensitive-rica.png",
+      "alt": "Toleriane Sensitive Rica La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-sensitive",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Sensitive",
+      "productType": "Crema"
+    },
+    {
+      "name": "Toleriane Ultra Dermallergo Serum",
+      "category": "serum",
+      "family": "Toleriane Dermallergo",
+      "description": "Sérum calmante de alta tolerancia para piel ultra sensible o reactiva.",
+      "claims": [
+        "Calma de forma inmediata",
+        "Ayuda a reducir la reactividad",
+        "Textura ligera hidratante"
+      ],
+      "image": "img/toleriane-ultra-dermallergo-serum.png",
+      "alt": "Toleriane Ultra Dermallergo Serum La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-dermallergo",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Dermallergo",
+      "productType": "Sérum"
+    },
+    {
+      "name": "Toleriane Compacto Mineral",
+      "category": "treatment",
+      "family": "Toleriane Make-Up",
+      "description": "Base de maquillaje mineral compacta para piel sensible, mixta o grasa.",
+      "claims": [
+        "Unifica y cubre imperfecciones",
+        "Acabado natural matificante",
+        "Hipoalergénico y no comedogénico"
+      ],
+      "image": "img/toleriane-compacto-mineral.png",
+      "alt": "Toleriane Compacto Mineral La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-make-up",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Make-Up",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Toleriane Base de Maquillaje Fluida Correctora de Alta Cobertura",
+      "category": "treatment",
+      "family": "Toleriane Make-Up",
+      "description": "Base fluida correctora de alta cobertura para piel sensible o intolerante.",
+      "claims": [
+        "Cubre imperfecciones visibles",
+        "Unifica el tono",
+        "Alta tolerancia en piel sensible"
+      ],
+      "image": "img/toleriane-base-de-maquillaje-fluida-correctora-de-alta-cobertura.png",
+      "alt": "Toleriane Base de Maquillaje Fluida Correctora de Alta Cobertura La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-make-up",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Make-Up",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Toleriane Lápiz de Ojos",
+      "category": "treatment",
+      "family": "Toleriane Make-Up",
+      "description": "Lápiz de ojos hipoalergénico formulado para ojos sensibles.",
+      "claims": [
+        "Define la mirada",
+        "Apto para ojos sensibles",
+        "Textura suave de aplicación fácil"
+      ],
+      "image": "img/toleriane-lapiz-de-ojos.png",
+      "alt": "Toleriane Lápiz de Ojos La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-make-up",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Make-Up",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Toleriane Lápiz de Cejas",
+      "category": "treatment",
+      "family": "Toleriane Make-Up",
+      "description": "Lápiz de cejas hipoalergénico para definir y rellenar cejas sensibles.",
+      "claims": [
+        "Define con precisión",
+        "Fórmula resistente al agua",
+        "Apto para ojos sensibles"
+      ],
+      "image": "img/toleriane-lapiz-de-cejas.png",
+      "alt": "Toleriane Lápiz de Cejas La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-make-up",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Make-Up",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Toleriane Máscara Volumen",
+      "category": "treatment",
+      "family": "Toleriane Make-Up",
+      "description": "Máscara de pestañas hipoalergénica para aportar volumen en ojos sensibles.",
+      "claims": [
+        "Aporta volumen visible",
+        "Alisa y estructura pestañas",
+        "Apta para usuarios de lentillas"
+      ],
+      "image": "img/toleriane-mascara-volumen.png",
+      "alt": "Toleriane Máscara Volumen La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-make-up",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Make-Up",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Toleriane Máscara de Pestañas Waterproof",
+      "category": "treatment",
+      "family": "Toleriane Make-Up",
+      "description": "Máscara de pestañas resistente al agua, formulada para ojos sensibles.",
+      "claims": [
+        "Volumen resistente al agua",
+        "Apta para ojos sensibles",
+        "Desmaquillado fácil"
+      ],
+      "image": "img/toleriane-mascara-de-pestanas-waterproof.png",
+      "alt": "Toleriane Máscara de Pestañas Waterproof La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-make-up",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Make-Up",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Toleriane Laca de Uñas Silicium",
+      "category": "treatment",
+      "family": "Toleriane Make-Up",
+      "description": "Esmalte de uñas con silicio para uñas sensibles, con color y brillo duradero.",
+      "claims": [
+        "Fortalece y protege la uña",
+        "Ayuda frente a UVA y UVB",
+        "Disponible en varios colores"
+      ],
+      "image": "img/toleriane-laca-de-unas-silicium.png",
+      "alt": "Toleriane Laca de Uñas Silicium La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-make-up",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Make-Up",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Toleriane Teint Blush",
+      "category": "treatment",
+      "family": "Toleriane Make-Up",
+      "description": "Colorete hipoalergénico de textura ultrasuave para piel sensible.",
+      "claims": [
+        "Aporta color natural",
+        "Textura suave y confortable",
+        "Fijación duradera"
+      ],
+      "image": "img/toleriane-teint-blush.png",
+      "alt": "Toleriane Teint Blush La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-make-up",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Make-Up",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Toleriane Teint Polvos Fijadores Matificantes",
+      "category": "treatment",
+      "family": "Toleriane Make-Up",
+      "description": "Polvos fijadores matificantes hipoalergénicos para piel sensible, grasa o con tendencia acneica.",
+      "claims": [
+        "Matifica la tez",
+        "Fija el maquillaje",
+        "Acabado natural y ligero"
+      ],
+      "image": "img/toleriane-teint-polvos-fijadores-matificantes.png",
+      "alt": "Toleriane Teint Polvos Fijadores Matificantes La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-toleriane-make-up",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Toleriane Make-Up",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Pure Vitamin C12 Serum",
+      "category": "serum",
+      "family": "Pure Vitamin C",
+      "description": "Sérum antioxidante con 12% de vitamina C pura para luminosidad, arrugas y textura irregular.",
+      "claims": [
+        "Ilumina la piel",
+        "Ayuda a suavizar arrugas",
+        "Mejora la textura cutánea"
+      ],
+      "image": "img/pure-vitamin-c12-serum.png",
+      "alt": "Pure Vitamin C12 Serum La Roche-Posay",
+      "badge": "Nuevo",
+      "section": "familia-pure-vitamin-c",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Pure Vitamin C",
+      "productType": "Sérum"
+    },
+    {
+      "name": "Pure Vitamin C Ojos",
+      "category": "treatment",
+      "family": "Pure Vitamin C",
+      "description": "Contorno de ojos antioxidante para piel sensible que ayuda a reducir arrugas y ojera apagada.",
+      "claims": [
+        "Reduce arrugas visibles",
+        "Mejora la firmeza",
+        "Unifica el tono del contorno"
+      ],
+      "image": "img/pure-vitamin-c-ojos.png",
+      "alt": "Pure Vitamin C Ojos La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-pure-vitamin-c",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Pure Vitamin C",
+      "productType": "Tratamiento"
+    },
+    {
+      "name": "Pure Vitamin C Crema Ligera",
+      "category": "moisturizer",
+      "family": "Pure Vitamin C",
+      "description": "Crema ligera antiarrugas con vitamina C para piel sensible normal a mixta.",
+      "claims": [
+        "Aporta luminosidad",
+        "Ayuda a corregir arrugas",
+        "Mejora firmeza y textura"
+      ],
+      "image": "img/pure-vitamin-c-crema-ligera.png",
+      "alt": "Pure Vitamin C Crema Ligera La Roche-Posay",
+      "badge": "La Roche-Posay",
+      "section": "familia-pure-vitamin-c",
+      "brand": "La Roche-Posay",
+      "brandFamily": "Pure Vitamin C",
+      "productType": "Crema"
+    },
+    {
+      "name": "Kerium Suavidad Extrema",
+      "category": "hair",
+      "subcategory": "shampoo",
+      "family": "Kerium",
+      "description": "Champú gel fisiológico de uso frecuente para cuero cabelludo sensible y cabello delicado.",
+      "claims": [
+        "Limpia con suavidad",
+        "Respeta el cuero cabelludo sensible",
+        "Deja el cabello flexible y brillante"
+      ],
+      "image": "img/kerium-suavidad-extrema.png",
+      "alt": "Kerium Suavidad Extrema Kerium",
+      "badge": "Kerium",
+      "section": "kerium-extension",
+      "brand": "Kerium",
+      "brandFamily": "Kerium",
+      "productType": "Shampoo",
+      "price": 1095,
+      "presentation": "6.8 oz",
+      "content": "200 mL",
+      "currency": "RD$",
+      "priceLabel": "RD$ 1,095"
+    },
+    {
+      "name": "Kerium B5 Baume",
+      "category": "hair",
+      "subcategory": "conditioner",
+      "family": "Kerium Acondicionador",
+      "description": "Bálsamo desenredante de pH 4.5 formulado para restaurar la cohesión de la cutícula después del lavado dermatológico.",
+      "claims": [
+        "Vitamina B5 pura para reparar y suavizar",
+        "Libre de siliconas pesadas y textura no oclusiva",
+        "Ideal tras champús antifúngicos o de tratamiento"
+      ],
+      "image": "img/kerium-b5-baume.png",
+      "alt": "Kerium B5 Baume acondicionador",
+      "badge": "Kerium",
+      "section": "kerium-extension",
+      "brand": "Kerium",
+      "brandFamily": "Kerium",
+      "productType": "Acondicionador",
+      "price": 1178,
+      "presentation": "6 oz",
+      "content": "237 mL",
+      "currency": "RD$",
+      "priceLabel": "RD$ 1,178"
+    },
+    {
+      "name": "Kerium Lipid-Repair",
+      "category": "hair",
+      "subcategory": "mask",
+      "family": "Kerium Mascarilla",
+      "description": "Mascarilla de recuperación lipídica enriquecida con Ceramida R para cabello sensibilizado por descamación crónica.",
+      "claims": [
+        "Rellena fisuras del tallo piloso",
+        "Devuelve elasticidad sin engrasar la raíz",
+        "Ayuda a recuperar brillo y suavidad"
+      ],
+      "image": "img/kerium-lipid-repair.png",
+      "alt": "Kerium Lipid-Repair mascarilla",
+      "badge": "Kerium",
+      "section": "kerium-extension",
+      "brand": "Kerium",
+      "brandFamily": "Kerium",
+      "productType": "Mascarilla",
+      "price": 2499,
+      "presentation": "16 oz",
+      "content": "473 mL",
+      "currency": "RD$",
+      "priceLabel": "RD$ 2,499"
+    },
+    {
+      "name": "Kerium Niacin-Barrier",
+      "category": "hair",
+      "subcategory": "serum",
+      "family": "Kerium Sérum",
+      "description": "Sérum protector con niacinamida al 5% para calmar la microinflamación y fortalecer la barrera del cuero cabelludo.",
+      "claims": [
+        "Niacinamida 5% contra irritación y sensibilidad",
+        "Madecassoside, prebióticos y Neurosensina para calmar",
+        "Diseñado para humedad extrema y polución urbana"
+      ],
+      "image": "img/kerium-niacin-barrier.png",
+      "alt": "Kerium Niacin-Barrier sérum protector",
+      "badge": "Nuevo",
+      "section": "kerium-extension",
+      "brand": "Kerium",
+      "brandFamily": "Kerium",
+      "productType": "Sérum",
+      "price": 3258,
+      "presentation": "4 oz",
+      "content": "118 mL",
+      "currency": "RD$",
+      "priceLabel": "RD$ 3,258"
+    }
+  ]
+}

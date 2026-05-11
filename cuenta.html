@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Cuenta · Kerium La Roche-Posay</title>
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/cuenta.css" />
+</head>
+<body>
+
+  <!-- Header/footer inyectados por header-footer.js -->
+
+  <main class="cuenta-page">
+
+    <!-- ════════════════════════════════════════
+         VISTA: SIN SESIÓN (Login / Registro)
+         ════════════════════════════════════════ -->
+    <section class="auth-section" id="authSection">
+
+      <div class="auth-visual">
+        <!--
+          ════════════════════════════════════════
+          IMAGEN: MI CUENTA — FONDO LATERAL
+          ════════════════════════════════════════
+          REEMPLAZA .auth-img-ph con:
+          <img src="img/cuenta-hero.jpg"
+               alt="Kerium Mi Cuenta"
+               class="auth-img" />
+          Dimensiones: 800×900 px, JPG
+          → Foto editorial de producto Kerium
+          → Fondo blanco/azul claro, composición limpia
+          ════════════════════════════════════════
+        -->
+        <div class="auth-img-ph">
+          <img src="img/cuenta-hero.jpg" alt="Mi Cuenta Kerium" class="auth-img" />
+        </div>
+        <div class="auth-visual-text">
+          <h2>Tu espacio Kerium</h2>
+          <ul class="auth-perks">
+            <li>✓ Historial de pedidos en un clic</li>
+            <li>✓ Direcciones guardadas para comprar más rápido</li>
+            <li>✓ Lista de deseos personalizada</li>
+            <li>✓ Acceso a ofertas exclusivas para miembros</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="auth-forms">
+
+        <!-- Tabs -->
+        <div class="tab-row" id="authTabs">
+          <button class="tab-btn active" id="tabSignIn">Iniciar sesión</button>
+          <button class="tab-btn"        id="tabSignUp">Crear cuenta</button>
+        </div>
+
+        <!-- ── LOGIN ── -->
+        <form class="auth-form" id="signInForm">
+          <div class="form-group">
+            <label for="siEmail">Correo electrónico</label>
+            <input type="email" id="siEmail" placeholder="tu@email.com" required autocomplete="email" />
+          </div>
+          <div class="form-group password-group">
+            <label for="siPass">Contraseña</label>
+            <div class="input-wrap">
+              <input type="password" id="siPass" placeholder="••••••••" required autocomplete="current-password" />
+              <button type="button" class="toggle-pass" data-target="siPass" aria-label="Ver contraseña">👁</button>
+            </div>
+          </div>
+          <div style="text-align:right;margin-top:-8px">
+            <button type="button" class="link-btn" id="forgotBtn">¿Olvidaste tu contraseña?</button>
+          </div>
+          <button type="submit" class="btn-primary btn-full" style="margin-top:10px">
+            Iniciar sesión
+          </button>
+          <p class="auth-status" id="siStatus"></p>
+          <div class="auth-divider"><span>o</span></div>
+          <p class="auth-switch-text">
+            ¿Aún no tienes cuenta?
+            <button type="button" class="link-btn" id="toSignUp">Regístrate gratis</button>
+          </p>
+        </form>
+
+        <!-- ── REGISTRO ── -->
+        <form class="auth-form" id="signUpForm" style="display:none">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="suFirst">Nombre</label>
+              <input type="text" id="suFirst" placeholder="María" required autocomplete="given-name" />
+            </div>
+            <div class="form-group">
+              <label for="suLast">Apellidos</label>
+              <input type="text" id="suLast" placeholder="López" required autocomplete="family-name" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="suEmail">Correo electrónico</label>
+            <input type="email" id="suEmail" placeholder="tu@email.com" required autocomplete="email" />
+          </div>
+          <div class="form-group password-group">
+            <label for="suPass">Contraseña</label>
+            <div class="input-wrap">
+              <input type="password" id="suPass" placeholder="Mín. 8 caracteres" required minlength="8" autocomplete="new-password" />
+              <button type="button" class="toggle-pass" data-target="suPass" aria-label="Ver contraseña">👁</button>
+            </div>
+            <div class="pass-strength" id="passStrength"><div class="pass-bar"></div></div>
+            <span class="pass-label" id="passLabel"></span>
+          </div>
+          <div class="form-group password-group">
+            <label for="suPass2">Repetir contraseña</label>
+            <input type="password" id="suPass2" placeholder="Repite la contraseña" required autocomplete="new-password" />
+          </div>
+          <div class="form-group checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="suPrivacy" required />
+              <span>Acepto la
+                <a href="https://www.laroche-posay.us/privacy-policy"
+                   target="_blank" rel="noopener">política de privacidad</a>
+              </span>
+            </label>
+          </div>
+          <div class="form-group checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="suNewsletter" />
+              <span>Quiero recibir novedades de Kerium</span>
+            </label>
+          </div>
+          <button type="submit" class="btn-primary btn-full" style="margin-top:8px">
+            Crear mi cuenta
+          </button>
+          <p class="auth-status" id="suStatus"></p>
+          <div class="auth-divider"><span>o</span></div>
+          <p class="auth-switch-text">
+            ¿Ya tienes cuenta?
+            <button type="button" class="link-btn" id="toSignIn">Inicia sesión</button>
+          </p>
+        </form>
+
+        <!-- ── RECUPERAR CONTRASEÑA ── -->
+        <form class="auth-form" id="forgotForm" style="display:none">
+          <p style="color:var(--muted);margin-bottom:16px;font-size:.92rem">
+            Te enviaremos un enlace de recuperación a tu correo.
+          </p>
+          <div class="form-group">
+            <label for="forgotEmail">Correo electrónico</label>
+            <input type="email" id="forgotEmail" placeholder="tu@email.com" required />
+          </div>
+          <button type="submit" class="btn-primary btn-full" style="margin-top:8px">
+            Enviar enlace
+          </button>
+          <p class="auth-status" id="forgotStatus"></p>
+          <button type="button" class="link-btn" id="backToLogin"
+                  style="margin-top:14px;display:block;text-align:center">
+            ← Volver al inicio de sesión
+          </button>
+        </form>
+
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         VISTA: CON SESIÓN (Dashboard)
+         ════════════════════════════════════════ -->
+    <section class="dashboard-section" id="dashboardSection" style="display:none">
+
+      <!-- Sidebar -->
+      <aside class="dashboard-sidebar">
+        <!--
+          IMAGEN: AVATAR DE USUARIO
+          REEMPLAZA .user-avatar-ph con:
+          <img src="img/avatar-default.svg"
+               alt="Avatar"
+               class="user-avatar-img" />
+          Dimensiones: 96×96 px, SVG o PNG
+          → Icono de persona genérico en azul claro
+          → Se puede personalizar con foto del usuario si la suben
+        -->
+        <div class="user-avatar-ph" id="userAvatarPh">
+          <img src="img/avatar-default.svg" alt="Avatar" class="user-avatar-img" />
+          <span id="userInitial">U</span>
+        </div>
+        <p class="user-name" id="userName">Usuario</p>
+        <p class="user-email-display" id="userEmailDisplay"></p>
+
+        <nav class="sidebar-nav">
+          <button class="sidebar-btn active" data-tab="overview">🏠 Resumen</button>
+          <button class="sidebar-btn" data-tab="orders">📦 Mis pedidos</button>
+          <button class="sidebar-btn" data-tab="addresses" id="addressesNavBtn">📍 Mis direcciones</button>
+          <button class="sidebar-btn" data-tab="wishlist" id="wishlistNavBtn">❤️ Mi lista de deseos</button>
+          <button class="sidebar-btn" data-tab="settings">⚙️ Configuración</button>
+        </nav>
+
+        <button type="button" class="btn-secondary" id="logoutBtn"
+                style="margin-top:24px;width:100%">
+          Cerrar sesión
+        </button>
+      </aside>
+
+      <!-- Contenido del dashboard -->
+      <div class="dashboard-content">
+
+        <!-- ── RESUMEN ── -->
+        <div class="dash-tab active" id="tab-overview">
+          <h2 class="dash-title" id="welcomeMsg">Bienvenida, Usuario</h2>
+          <div class="overview-grid">
+            <div class="overview-card" id="overviewOrders">
+              <span class="overview-icon">📦</span>
+              <span class="overview-num">0</span>
+              <span>Pedidos realizados</span>
+            </div>
+            <div class="overview-card" id="overviewWishlist">
+              <span class="overview-icon">❤️</span>
+              <span class="overview-num">0</span>
+              <span>En tu lista de deseos</span>
+            </div>
+            <div class="overview-card" id="overviewAddresses">
+              <span class="overview-icon">📍</span>
+              <span class="overview-num">0</span>
+              <span>Direcciones guardadas</span>
+            </div>
+          </div>
+          <div class="overview-cta">
+            <a href="productos.html" class="btn-primary">Explorar Kerium</a>
+            <a href="carrito.html"   class="btn-secondary">Ver carrito</a>
+          </div>
+        </div>
+
+        <!-- ── PEDIDOS ── -->
+        <div class="dash-tab" id="tab-orders" style="display:none">
+          <h2 class="dash-title">Mis pedidos</h2>
+          <div id="ordersList" class="orders-list"></div>
+        </div>
+
+        <!-- ── DIRECCIONES ── -->
+        <div class="dash-tab" id="tab-addresses" style="display:none">
+          <h2 class="dash-title">Mis direcciones</h2>
+          <div class="addresses-grid" id="addressesGrid"></div>
+          <button type="button" class="btn-secondary" id="addAddressBtn"
+                  style="margin-top:20px">
+            + Añadir dirección
+          </button>
+
+          <!-- Formulario añadir dirección (oculto por defecto) -->
+          <form class="address-form" id="addressForm" style="display:none">
+            <h3 style="margin-bottom:16px">Nueva dirección</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Nombre</label>
+                <input type="text" id="addrName" placeholder="Nombre completo" required />
+              </div>
+              <div class="form-group">
+                <label>Teléfono</label>
+                <input type="tel" id="addrPhone" placeholder="+1 809 000 0000" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Dirección</label>
+              <input type="text" id="addrStreet" placeholder="Calle, número, piso…" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Ciudad</label>
+                <input type="text" id="addrCity" placeholder="Santo Domingo" required />
+              </div>
+              <div class="form-group">
+                <label>Código postal</label>
+                <input type="text" id="addrZip" placeholder="10100" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>País</label>
+              <select id="addrCountry">
+                <option>España</option>
+                <option>México</option>
+                <option>Argentina</option>
+                <option>Colombia</option>
+                <option>Chile</option>
+                <option>United States</option>
+                <option>France</option>
+              </select>
+            </div>
+            <div style="display:flex;gap:12px;margin-top:16px">
+              <button type="submit" class="btn-primary">Guardar dirección</button>
+              <button type="button" class="btn-secondary" id="cancelAddr">Cancelar</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- ── LISTA DE DESEOS ── -->
+        <div class="dash-tab" id="tab-wishlist" style="display:none">
+          <h2 class="dash-title">Mi lista de deseos</h2>
+          <div class="wishlist-grid" id="wishlistGrid"></div>
+
+          <!-- Productos para añadir a wishlist -->
+          <div style="margin-top:32px">
+            <h3 style="margin-bottom:16px">Añadir a tu lista:</h3>
+            <div class="wishlist-add-grid" id="wishlistAddGrid"></div>
+          </div>
+        </div>
+
+        <!-- ── CONFIGURACIÓN ── -->
+        <div class="dash-tab" id="tab-settings" style="display:none">
+          <h2 class="dash-title">Configuración de cuenta</h2>
+          <form class="settings-form" id="settingsForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="stFirst">Nombre</label>
+                <input type="text" id="stFirst" placeholder="Tu nombre" autocomplete="given-name" />
+              </div>
+              <div class="form-group">
+                <label for="stLast">Apellidos</label>
+                <input type="text" id="stLast" placeholder="Tus apellidos" autocomplete="family-name" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="stEmail">Correo electrónico</label>
+              <input type="email" id="stEmail" autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="stNewPass">Nueva contraseña</label>
+              <input type="password" id="stNewPass" placeholder="Dejar vacío para no cambiar" autocomplete="new-password" />
+            </div>
+            <div class="form-group checkbox-group" style="margin-top:4px">
+              <label class="checkbox-label">
+                <input type="checkbox" id="stNewsletter" />
+                <span>Recibir newsletter de Kerium</span>
+              </label>
+            </div>
+            <div class="form-group checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="stLang" />
+                <span>Preferir contenido en inglés</span>
+              </label>
+            </div>
+            <button type="submit" class="btn-primary" style="margin-top:18px">
+              Guardar cambios
+            </button>
+            <p class="auth-status" id="settingsStatus"></p>
+          </form>
+
+          <!-- Zona peligro -->
+          <div class="danger-zone">
+            <h4>Zona de peligro</h4>
+            <p>Eliminar tu cuenta es una acción irreversible.</p>
+            <button type="button" class="btn-danger" id="deleteAccountBtn">
+              Eliminar mi cuenta
+            </button>
+          </div>
+        </div>
+
+      </div><!-- /.dashboard-content -->
+    </section>
+
+  </main>
+
+  <script src="javascript/header-footer.js"></script>
+  <script src="javascript/shared.js"></script>
+  <script src="javascript/cuenta.js"></script>
+</body>
+</html>

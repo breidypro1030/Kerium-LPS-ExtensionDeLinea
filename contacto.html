@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto · Kerium La Roche-Posay</title>
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/contacto.css" />
+</head>
+<body>
+
+  <!-- Header/footer inyectados por header-footer.js -->
+
+  <main>
+
+    <!-- ══════════════════════════════════════════
+         HERO
+         ══════════════════════════════════════════ -->
+    <section class="page-hero-strip contact-hero">
+      <!--
+        ════════════════════════════════════════
+        IMAGEN FONDO HERO — CONTACTO
+        ════════════════════════════════════════
+        En contacto.css, .contact-hero, añade:
+          background-image:
+            linear-gradient(to right, rgba(238,245,250,.97) 40%, rgba(238,245,250,.6)),
+            url("../img/contacto-hero.jpg");
+          background-size: cover;
+          background-position: center;
+        Dimensiones: 1920×500 px, JPG
+        → Foto de persona hablando por teléfono / atención al cliente
+        → Entorno limpio, tonos azul claro / blanco
+        ════════════════════════════════════════
+      -->
+      <span class="hero-badge">CONTACTO</span>
+      <h1>Estamos para orientarte</h1>
+      <p>
+        Resuelve dudas sobre rutinas, productos Kerium y puntos de venta autorizados
+        en República Dominicana desde un tono claro, clínico y cercano.
+      </p>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         TARJETAS DE CONTACTO RÁPIDO
+         ══════════════════════════════════════════ -->
+    <section class="contact-cards-section">
+      <div class="contact-cards-inner">
+
+        <div class="contact-card">
+          <!--
+            ICONO: Email
+            img/icon-email.svg — 48×48 px SVG azul
+            REEMPLAZA el emoji con:
+            <img src="img/icon-email.svg" alt="" class="contact-icon-img" />
+          -->
+          <div class="contact-icon">✉️</div>
+          <h3>Email</h3>
+          <p>Respuesta en menos de 24 horas hábiles.</p>
+          <a href="mailto:kerium@laroche-posay.do" class="contact-link">
+            kerium@laroche-posay.do
+          </a>
+        </div>
+
+        <div class="contact-card">
+          <!--
+            ICONO: Teléfono
+            img/icon-phone.svg — 48×48 px SVG azul
+          -->
+          <div class="contact-icon">📞</div>
+          <h3>Teléfono</h3>
+          <p>Lunes a viernes · 9:00 – 18:00 h</p>
+          <a href="tel:+18090000000" class="contact-link">+1 809 000 0000</a>
+        </div>
+
+        <div class="contact-card">
+          <!--
+            ICONO: Instagram
+            img/icon-instagram.svg — 48×48 px SVG
+          -->
+          <div class="contact-icon">📷</div>
+          <h3>Instagram</h3>
+          <p>Síguenos y contáctanos por DM.</p>
+          <a href="https://www.instagram.com/kerium_do?igsh=bGgyM2JpbWx3YXpn&utm_source=qr"
+             target="_blank" rel="noopener" class="contact-link">
+            @kerium_do
+          </a>
+        </div>
+
+        <div class="contact-card">
+          <!--
+            ICONO: Tiendas / Location
+            img/icon-location.svg — 48×48 px SVG azul
+          -->
+          <div class="contact-icon">📍</div>
+          <h3>Encuentra tu tienda</h3>
+          <p>Consulta farmacias, clínicas y tiendas especializadas autorizadas.</p>
+          <a href="localizador.html"
+             target="_blank" rel="noopener" class="contact-link">
+            Ver puntos de venta
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SECCIÓN DIVIDIDA: FORMULARIO + INFO
+         ══════════════════════════════════════════ -->
+    <section class="contact-main-section">
+      <div class="contact-main-inner">
+
+        <!-- ── FORMULARIO DE CONTACTO ── -->
+        <div class="contact-form-wrap">
+          <span class="section-tag">Escríbenos</span>
+          <h2 class="section-h2">Envíanos un mensaje</h2>
+
+          <form class="contact-form" id="contactForm" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Nombre completo *</label>
+                <input type="text" id="contactName" name="name"
+                       placeholder="Tu nombre" required autocomplete="name" />
+                <span class="field-error" id="nameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Correo electrónico *</label>
+                <input type="email" id="contactEmail" name="email"
+                       placeholder="tu@email.com" required autocomplete="email" />
+                <span class="field-error" id="emailError"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">Asunto *</label>
+              <select id="contactSubject" name="subject" required>
+                <option value="" disabled selected>Selecciona un asunto…</option>
+                <option value="producto">Consulta sobre productos</option>
+                <option value="pedido">Disponibilidad y compra</option>
+                <option value="devolucion">Devolución o cambio</option>
+                <option value="experto">Consejo de experto</option>
+                <option value="prensa">Prensa / colaboración</option>
+                <option value="otro">Otro</option>
+              </select>
+              <span class="field-error" id="subjectError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMsg">Mensaje *</label>
+              <textarea id="contactMsg" name="message"
+                        placeholder="Escribe tu consulta aquí…"
+                        rows="6" required minlength="20"></textarea>
+              <span class="field-error" id="msgError"></span>
+            </div>
+
+            <div class="form-group checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="contactPrivacy" required />
+                <span>
+                  Acepto la
+                  <a href="https://www.laroche-posay.us/privacy-policy"
+                     target="_blank" rel="noopener">política de privacidad</a>
+                  de La Roche-Posay.
+                </span>
+              </label>
+              <span class="field-error" id="privacyError"></span>
+            </div>
+
+            <div class="form-group checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="contactNewsletter" />
+                <span>Quiero recibir novedades y consejos de Kerium por email.</span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn-primary btn-full" id="contactSubmitBtn">
+              <span data-i18n="send.message">Enviar mensaje</span>
+              <svg style="width:16px;height:16px;margin-left:8px" viewBox="0 0 24 24"
+                   fill="none" stroke="currentColor" stroke-width="2.5"
+                   stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+
+            <!-- Estado del formulario -->
+            <div class="form-status-box" id="contactStatusBox" role="alert" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <!-- ── PANEL INFORMATIVO LATERAL ── -->
+        <div class="contact-info-panel">
+
+          <!--
+            ════════════════════════════════════════
+            IMAGEN: EQUIPO / SERVICIO AL CLIENTE
+            ════════════════════════════════════════
+            REEMPLAZA .info-img-ph con:
+            <img src="img/contact-team.jpg"
+                 alt="Equipo Kerium"
+                 class="info-img" />
+            Dimensiones: 560×380 px, JPG
+            → Foto del equipo de atención al cliente
+            → Entorno luminoso, sonrisas, profesionalismo
+            ════════════════════════════════════════
+          -->
+          <img src="img/descarga (2).jpg" alt="Equipo Kerium" class="info-img" />
+
+          <div class="info-content">
+            <span class="section-tag">Atención al cliente</span>
+            <h3>¿En qué te podemos ayudar?</h3>
+            <ul class="info-list">
+              <li>
+                <span class="info-bullet">→</span>
+                <div>
+                  <strong>Orientacion de rutina</strong>
+                  <p>Te ayudamos a elegir la rutina Kerium más adecuada para tu tipo de cabello.</p>
+                </div>
+              </li>
+              <li>
+                <span class="info-bullet">→</span>
+                <div>
+                  <strong>Canales de compra</strong>
+                  <p>Consulta el estado de tu pedido en tiempo real con tu número de referencia.</p>
+                </div>
+              </li>
+              <li>
+                <span class="info-bullet">→</span>
+                <div>
+                  <strong>Devoluciones y garantía</strong>
+                  <p>30 días de garantía de satisfacción. Te gestionamos la devolución sin coste.</p>
+                </div>
+              </li>
+              <li>
+                <span class="info-bullet">→</span>
+                <div>
+                  <strong>Consulta con dermatólogo</strong>
+                  <p>Nuestros expertos pueden orientarte sobre el cuidado capilar dermatológico.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- FAQ rápido -->
+          <div class="faq-mini">
+            <h4>Preguntas frecuentes</h4>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                ¿Cuánto tarda el envío?
+                <span class="faq-arrow">▸</span>
+              </button>
+              <div class="faq-a">
+                Enviamos en 24-48 horas laborables. Recibirás un correo de seguimiento cuando tu pedido esté en camino.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                ¿Puedo devolver un producto?
+                <span class="faq-arrow">▸</span>
+              </button>
+              <div class="faq-a">
+                Sí. Tienes 30 días desde la recepción para solicitar una devolución. Escríbenos y lo gestionamos sin coste adicional.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                ¿Los productos son aptos para pieles sensibles?
+                <span class="faq-arrow">▸</span>
+              </button>
+              <div class="faq-a">
+                Sí. Toda la línea Kerium está formulada y testada dermatológicamente para pieles y cueros cabelludos sensibles.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-q" aria-expanded="false">
+                ¿Dónde comprar Kerium en tienda física?
+                <span class="faq-arrow">▸</span>
+              </button>
+              <div class="faq-a">
+                Kerium estará disponible en farmacias y parafarmacias seleccionadas.<a href="localizador.html" target="_blank" > Consulta el mapa de puntos de venta.</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         NEWSLETTER (id="newsletter" para ancla desde footer)
+         ══════════════════════════════════════════ -->
+    <section class="newsletter-contact" id="newsletter">
+      <!--
+        IMAGEN FONDO NEWSLETTER:
+        En contacto.css, .newsletter-contact:
+          background-image: url("../img/newsletter-contact-bg.jpg");
+          background-size: cover; background-position: center;
+        Dimensiones: 1920×400 px, JPG
+        → Fondo suave azul/blanco, minimalista
+      -->
+      <div class="nl-overlay"></div>
+      <div class="nl-content">
+        <span class="section-tag" style="color:#fff">Newsletter</span>
+        <h2 class="section-h2" style="color:#fff">
+          Recibe consejos capilares y novedades Kerium
+        </h2>
+        <p style="color:rgba(255,255,255,.85);margin-bottom:28px">
+          Rutinas de expertos, lanzamientos exclusivos y ofertas para suscriptores.
+        </p>
+        <form class="nl-form" id="nlForm">
+          <input type="text"  id="nlName"  placeholder="Tu nombre"          required autocomplete="given-name" />
+          <input type="email" id="nlEmail" placeholder="tu@email.com"       required autocomplete="email" />
+          <button type="submit" class="btn-primary" style="background:#fff;color:#111;min-height:52px">
+            Suscribirme
+          </button>
+        </form>
+        <p class="nl-status" id="nlStatus"></p>
+        <p style="font-size:.78rem;color:rgba(255,255,255,.6);margin-top:14px">
+          Sin spam. Puedes cancelar la suscripción en cualquier momento.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="javascript/header-footer.js"></script>
+  <script src="javascript/shared.js"></script>
+  <script src="javascript/contacto.js"></script>
+</body>
+</html>

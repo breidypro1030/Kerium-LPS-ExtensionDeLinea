@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Pedido confirmado">
+  <rect width="200" height="200" rx="32" fill="#eef8ff"/>
+  <circle cx="100" cy="94" r="54" fill="#ffffff" stroke="#17a3e6" stroke-width="8"/>
+  <path d="M72 95l18 18 39-44" fill="none" stroke="#111" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M58 160h84" stroke="#b8dff2" stroke-width="8" stroke-linecap="round"/>
+</svg>

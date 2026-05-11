@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Carrito · Kerium La Roche-Posay</title>
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/carrito.css" />
+</head>
+<body>
+
+  <!-- Header inyectado dinámicamente -->
+
+  <main class="cart-page">
+
+    <div class="cart-layout">
+
+      <!-- ══════════════════════════════════════════
+           COLUMNA IZQUIERDA: ARTÍCULOS DEL CARRITO
+           ══════════════════════════════════════════ -->
+      <div class="cart-left">
+        <h1 class="cart-title">Mi Carrito <span id="cartItemCountBig" class="count-badge">0</span></h1>
+
+        <!-- Lista de artículos -->
+        <div class="cart-items-page" id="cartItemsPage">
+          <!-- Vacío por defecto -->
+          <div class="cart-empty-state" id="cartEmptyState">
+            <!--
+              ════════════════════════════════════════════
+              IMAGEN: CARRITO VACÍO
+              ════════════════════════════════════════════
+              <img src="img/cart-empty.svg"
+                   alt="Carrito vacío"
+                   style="width:120px;margin:0 auto 20px;display:block;" />
+              Dimensiones: 200×200 px, SVG o PNG
+              → Ilustración simple de carrito vacío
+              → Colores: azul claro / gris claro
+              ════════════════════════════════════════════
+            -->
+            <img src="img/cart-empty.svg" alt="Carrito vacío" class="empty-asset" />
+            <h3>Tu carrito está vacío</h3>
+            <p>Explora nuestra línea capilar Kerium y añade tus productos favoritos.</p>
+            <a href="productos.html" class="btn-primary">Ver productos</a>
+          </div>
+        </div>
+
+        <div id="cartActions" style="display:none;margin-top:16px">
+          <button type="button" id="clearCartBtn" class="btn-danger">
+            Vaciar carrito
+          </button>
+        </div>
+
+        <!-- Puede que quieran esto también -->
+        <div class="upsell-section" id="upsellSection" style="display:none">
+          <h3 style="margin-bottom:16px">También te puede interesar</h3>
+          <div class="upsell-grid">
+            <!--
+              IMAGEN: PRODUCTO SUGERIDO 1
+              <img src="img/productos/keriuextrasuave.png" alt="Kerium Suavidad Extrema" class="upsell-img" />
+            -->
+            <div class="upsell-card">
+              <div class="upsell-img-wrap">
+                <img src="img/kerium-suavidad-extrema.png" alt="Kerium Suavidad Extrema" class="upsell-img" />
+              </div>
+              <div class="upsell-info">
+                <span>Kerium Suavidad Extrema</span>
+                <button class="btn-secondary" style="font-size:.8rem;min-height:36px;padding:0 14px"
+                        type="button" data-product="Kerium Suavidad Extrema" data-price="1095" onclick="addToCartFromPage(this)">
+                  Añadir
+                </button>
+              </div>
+            </div>
+            <!--
+              IMAGEN: PRODUCTO SUGERIDO 2
+              <img src="img/kerium-mask-repair.png" alt="Kerium Lipid-Repair" class="upsell-img" />
+            -->
+            <div class="upsell-card">
+              <div class="upsell-img-wrap">
+                <img src="img/kerium-mask-repair.png" alt="Kerium Lipid-Repair" class="upsell-img" />
+              </div>
+              <div class="upsell-info">
+                <span>Kerium Lipid-Repair</span>
+                <button class="btn-secondary" style="font-size:.8rem;min-height:36px;padding:0 14px"
+                        type="button" data-product="Kerium Lipid-Repair" data-price="2499" onclick="addToCartFromPage(this)">
+                  Añadir
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ══════════════════════════════════════════
+           COLUMNA DERECHA: RESUMEN Y CHECKOUT
+           ══════════════════════════════════════════ -->
+      <div class="cart-right">
+
+        <!-- Paso 1: Resumen -->
+        <div class="checkout-step" id="step1">
+          <h2 class="step-title">Resumen del pedido</h2>
+          <div class="summary-box">
+            <div class="summary-line">
+              <span>Artículos</span>
+              <span id="summaryItems">0</span>
+            </div>
+            <div class="summary-line">
+              <span>Envío</span>
+              <span>Gratis</span>
+            </div>
+            <div class="summary-total">
+              <span>Estimado</span>
+              <span id="summaryTotal">RD$ 0</span>
+            </div>
+            <p class="summary-note">Resumen referencial para visualizar la experiencia de compra Kerium.</p>
+          </div>
+          <button class="btn-primary btn-full" id="goToCheckout" style="margin-top:18px" disabled>
+            Proceder al pago
+          </button>
+          <a href="productos.html" class="btn-secondary btn-full" style="margin-top:10px">
+            Seguir comprando
+          </a>
+        </div>
+
+        <!-- Paso 2: Opciones de envío y pago -->
+        <div class="checkout-step" id="step2" style="display:none">
+          <h2 class="step-title">Opciones de entrega y pago</h2>
+
+          <!-- Fecha de entrega -->
+          <div class="checkout-field">
+            <label for="deliveryDate">
+              📅 Fecha de entrega deseada
+            </label>
+            <input type="date" id="deliveryDate" min="" required />
+            <p class="field-hint">Entrega en 2–4 días laborables tras la fecha elegida.</p>
+          </div>
+
+          <!-- Método de pago -->
+          <div class="checkout-field">
+            <label>💳 Método de pago</label>
+            <div class="payment-options">
+
+              <label class="payment-option">
+                <input type="radio" name="payment" value="card" checked />
+                <span class="payment-label">
+                  <!--
+                    IMAGEN: ICONO TARJETA
+                    <img src="img/icon-card.svg" alt="" style="width:28px;height:18px" />
+                  -->
+                  💳 Tarjeta de crédito / débito
+                </span>
+              </label>
+
+              <label class="payment-option">
+                <input type="radio" name="payment" value="paypal" />
+                <span class="payment-label">
+                  <!--
+                    IMAGEN: LOGO PAYPAL
+                    <img src="img/logo-paypal.svg" alt="PayPal" style="height:22px" />
+                  -->
+                  🅿 PayPal
+                </span>
+              </label>
+
+              <label class="payment-option">
+                <input type="radio" name="payment" value="transfer" />
+                <span class="payment-label">
+                  🏦 Transferencia bancaria
+                </span>
+              </label>
+
+            </div>
+          </div>
+
+          <!-- Datos de tarjeta (solo si pago = card) -->
+          <div id="cardFields" class="checkout-field">
+            <label>Datos de la tarjeta</label>
+            <input type="text" placeholder="Número de tarjeta (16 dígitos)" maxlength="19" id="cardNum" />
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px">
+              <input type="text" placeholder="MM/AA" maxlength="5" id="cardExp" />
+              <input type="text" placeholder="CVV" maxlength="4" id="cardCvv" />
+            </div>
+            <input type="text" placeholder="Nombre en la tarjeta" style="margin-top:10px" id="cardName" />
+          </div>
+
+          <div style="display:flex;gap:10px;margin-top:18px">
+            <button type="button" class="btn-secondary" id="backToCart">← Volver</button>
+            <button type="button" class="btn-primary" style="flex:1" id="placeOrder">
+              Confirmar pedido
+            </button>
+          </div>
+        </div>
+
+        <!-- Paso 3: Confirmación -->
+        <div class="checkout-step" id="step3" style="display:none">
+          <!--
+            ════════════════════════════════════════════
+            IMAGEN: CONFIRMACIÓN DE PEDIDO
+            ════════════════════════════════════════════
+            <img src="img/order-confirmed.svg"
+                 alt="Pedido confirmado"
+                 style="width:100px;margin:0 auto 20px;display:block;" />
+            Dimensiones: 200×200 px, SVG
+            → Ilustración de check / confirmación
+            → Color verde o azul de la marca
+            ════════════════════════════════════════════
+          -->
+          <img src="img/order-confirmed.svg" alt="Pedido confirmado" class="confirmed-asset" />
+          <h2 class="step-title" style="text-align:center;color:var(--accent)">
+            ¡Pedido confirmado!
+          </h2>
+          <p id="confirmationMsg" style="text-align:center;color:var(--muted);line-height:1.7;margin-bottom:24px"></p>
+          <a href="productos.html" class="btn-primary btn-full">Seguir comprando</a>
+          <a href="cuenta.html" class="btn-secondary btn-full" style="margin-top:10px">Ver mis pedidos</a>
+        </div>
+
+      </div><!-- /.cart-right -->
+
+    </div><!-- /.cart-layout -->
+  </main>
+
+  <script src="javascript/header-footer.js"></script>
+  <script src="javascript/shared.js"></script>
+  <script src="javascript/carrito.js"></script>
+</body>
+</html>

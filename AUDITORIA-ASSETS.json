@@ -1,0 +1,940 @@
+[
+  {
+    "product": "Agua Micelar Piel Reactiva",
+    "target": "agua-micelar-piel-reactiva.png",
+    "source": "agua-micelar-piel-reactiva.png",
+    "method": "existing-reference",
+    "score": 1.0
+  },
+  {
+    "product": "Agua Micelar Piel Sensible",
+    "target": "agua-micelar-piel-sensible.png",
+    "source": "agua-micelar-piel-sensible.png",
+    "method": "existing-reference",
+    "score": 1.0
+  },
+  {
+    "product": "Agua Micelar Oil Infused",
+    "target": "agua-micelar-oil-infused.png",
+    "source": "aguamicelaroilinfused.png",
+    "method": "existing-reference",
+    "score": 1.0
+  },
+  {
+    "product": "Effaclar Agua Micelar",
+    "target": "effaclar-agua-micelar.png",
+    "source": "effaclar-agua-micelar.png",
+    "method": "existing-reference",
+    "score": 1.0
+  },
+  {
+    "product": "Agua Termal",
+    "target": "agua-termal.png",
+    "source": "agua-termal.png",
+    "method": "existing-reference",
+    "score": 1.0
+  },
+  {
+    "product": "Anthelios UVMune 400 Fluido Antimanchas SPF50+",
+    "target": "anthelios-uvmune-400-fluido-antimanchas-spf50-plus.png",
+    "source": "anthelios-uvmune-400-fluido-antimanchas-spf50.png",
+    "method": "existing-reference",
+    "score": 1.0
+  },
+  {
+    "product": "Anthelios UVAir SPF50+ Serum Solar",
+    "target": "anthelios-uvair-spf50-plus-serum-solar.png",
+    "source": "anthelios-uvair-serum-solar.png",
+    "method": "existing-reference",
+    "score": 1.0
+  },
+  {
+    "product": "Anthelios UVAir SPF50+ Serum Solar con Color",
+    "target": "anthelios-uvair-spf50-plus-serum-solar-con-color.png",
+    "source": "anthelios-uvair-serum-solar-con-color.png",
+    "method": "existing-reference",
+    "score": 1.0
+  },
+  {
+    "product": "Anthelios UVAir Vitamin Sun Stick SPF50+",
+    "target": "anthelios-uvair-vitamin-sun-stick-spf50-plus.png",
+    "source": "anthelios-uvair-vitamin-sun-stick-spf50.png",
+    "method": "existing-reference",
+    "score": 1.0
+  },
+  {
+    "product": "Anthelios 100KA+ Med",
+    "target": "anthelios-100ka-plus-med.png",
+    "source": "anthelios oil correct.png",
+    "method": "matched-local",
+    "score": 0.59
+  },
+  {
+    "product": "Anthelios Spray Invisible SPF30",
+    "target": "anthelios-spray-invisible-spf30.png",
+    "source": "antheliosprayinvisiblespf30.png",
+    "method": "matched-local",
+    "score": 1.022
+  },
+  {
+    "product": "Anthelios Age Correct SPF50",
+    "target": "anthelios-age-correct-spf50.png",
+    "source": "anthelios oil correct.png",
+    "method": "matched-local",
+    "score": 0.784
+  },
+  {
+    "product": "Anthelios Age Correct con Color SPF50",
+    "target": "anthelios-age-correct-con-color-spf50.png",
+    "source": "age correct color spf50.png",
+    "method": "matched-local",
+    "score": 0.769
+  },
+  {
+    "product": "Anthelios Dermo-Pediatrics Loción para Bebés SPF50+",
+    "target": "anthelios-dermo-pediatrics-locion-para-bebes-spf50-plus.png",
+    "source": "antheliodemopedriaticlocionparabebes.png",
+    "method": "matched-local",
+    "score": 0.833
+  },
+  {
+    "product": "Anthelios Dermo-Pediatrics Loción Wet Skin SPF50+",
+    "target": "anthelios-dermo-pediatrics-locion-wet-skin-spf50-plus.png",
+    "source": "anthelios locion wetskinspf50.png",
+    "method": "matched-local",
+    "score": 0.74
+  },
+  {
+    "product": "Anthelios Family Spray SPF50+",
+    "target": "anthelios-family-spray-spf50-plus.png",
+    "source": "antheliosecoconsiusfamilispray.png",
+    "method": "matched-local",
+    "score": 0.684
+  },
+  {
+    "product": "Anthelios Leche Hidratante SPF50+ Eco-Sostenible",
+    "target": "anthelios-leche-hidratante-spf50-plus-eco-sostenible.png",
+    "source": "anthelioslocionhidratantespf50mas.png",
+    "method": "matched-local",
+    "score": 0.724
+  },
+  {
+    "product": "Anthelios UVSPORT Bruma Invisible Refrescante SPF50+",
+    "target": "anthelios-uvsport-bruma-invisible-refrescante-spf50-plus.png",
+    "source": "anthelios-uvsport-bruma-invisible-spf50.png",
+    "method": "existing-reference",
+    "score": 1.0
+  },
+  {
+    "product": "Anthelios UVSPORT Loción Resistente al Sudor y la Humedad SPF50+",
+    "target": "anthelios-uvsport-locion-resistente-al-sudor-y-la-humedad-spf50-plus.png",
+    "source": "anthelios-uvsport-locion-sudor-humedad-spf50.png",
+    "method": "existing-reference",
+    "score": 1.0
+  },
+  {
+    "product": "Anthelios UVSPORT Pró-Resistancia Protector Solar Stick SPF50+",
+    "target": "anthelios-uvsport-pro-resistancia-protector-solar-stick-spf50-plus.png",
+    "source": "anthelios-uvair-vitamin-sun-stick-spf50.png",
+    "method": "matched-local",
+    "score": 0.587
+  },
+  {
+    "product": "Anthelios Dermo-Pediatrics Spray Invisible SPF50+",
+    "target": "anthelios-dermo-pediatrics-spray-invisible-spf50-plus.png",
+    "source": "antheliosuvmunesprayinvisiblespf50.png",
+    "method": "matched-local",
+    "score": 0.716
+  },
+  {
+    "product": "Anthelios Spray Invisible SPF50+",
+    "target": "anthelios-spray-invisible-spf50-plus.png",
+    "source": "antheliosprayinvisiblespf30.png",
+    "method": "matched-local",
+    "score": 0.921
+  },
+  {
+    "product": "Anthelios Bruma Invisible Anti-Brillos SPF50 Rostro",
+    "target": "anthelios-bruma-invisible-anti-brillos-spf50-rostro.png",
+    "source": "brumainvisibleantibrillosrostro.png",
+    "method": "matched-local",
+    "score": 0.816
+  },
+  {
+    "product": "Anthelios Oil Correct SPF50+",
+    "target": "anthelios-oil-correct-spf50-plus.png",
+    "source": "anthelios oil correct.png",
+    "method": "matched-local",
+    "score": 0.849
+  },
+  {
+    "product": "Anthelios Post UV Loción After Sun",
+    "target": "anthelios-post-uv-locion-after-sun.png",
+    "source": "anthelios locionaftersun.png",
+    "method": "matched-local",
+    "score": 0.925
+  },
+  {
+    "product": "Anthelios Sensitive Areas Stick SPF50+",
+    "target": "anthelios-sensitive-areas-stick-spf50-plus.png",
+    "source": "anthelios-uvair-vitamin-sun-stick-spf50.png",
+    "method": "matched-local",
+    "score": 0.632
+  },
+  {
+    "product": "Anthelios UVMune 400 Dermo-Pediatrics Loción Hidratante SPF50+",
+    "target": "anthelios-uvmune-400-dermo-pediatrics-locion-hidratante-spf50-plus.png",
+    "source": "antheliosuvmune400cremahidratantespf50sinperfume.png",
+    "method": "matched-local",
+    "score": 0.717
+  },
+  {
+    "product": "Anthelios UVMune 400 Dermo-Pediatrics Fluido Invisible SPF50+",
+    "target": "anthelios-uvmune-400-dermo-pediatrics-fluido-invisible-spf50-plus.png",
+    "source": "antheliosuvmune400fluidoinvisiblespf50sinperfume.png",
+    "method": "matched-local",
+    "score": 0.762
+  },
+  {
+    "product": "Anthelios UVMune 400 Dermo-Pediatrics Spray Invisible SPF50+",
+    "target": "anthelios-uvmune-400-dermo-pediatrics-spray-invisible-spf50-plus.png",
+    "source": "antheliosuvmunesprayinvisiblespf50.png",
+    "method": "matched-local",
+    "score": 0.756
+  },
+  {
+    "product": "Anthelios UVMune 400 Crema Hidratante SPF50+ Sin Perfume",
+    "target": "anthelios-uvmune-400-crema-hidratante-spf50-plus-sin-perfume.png",
+    "source": "antheliosuvmune400cremahidratantespf50sinperfume.png",
+    "method": "matched-local",
+    "score": 1.0
+  },
+  {
+    "product": "Anthelios UVMune 400 Crema Hidratante SPF50+ Con Color",
+    "target": "anthelios-uvmune-400-crema-hidratante-spf50-plus-con-color.png",
+    "source": "antheliosuvmune400cremahidratanteconcolorspf50.png",
+    "method": "matched-local",
+    "score": 0.894
+  },
+  {
+    "product": "Anthelios UVMune 400 Fluido Invisible SPF50+ Sin Perfume",
+    "target": "anthelios-uvmune-400-fluido-invisible-spf50-plus-sin-perfume.png",
+    "source": "antheliosuvmune400fluidoinvisiblespf50sinperfume.png",
+    "method": "matched-local",
+    "score": 1.0
+  },
+  {
+    "product": "Anthelios UVMune 400 Fluido Invisible SPF50+ Con Color",
+    "target": "anthelios-uvmune-400-fluido-invisible-spf50-plus-con-color.png",
+    "source": "antheliosuvmune400fluidoinviisblespf50concolor.png",
+    "method": "matched-local",
+    "score": 0.978
+  },
+  {
+    "product": "Anthelios UVMune 400 Oil Control Fluido SPF50+",
+    "target": "anthelios-uvmune-400-oil-control-fluido-spf50-plus.png",
+    "source": "antheliosuvmune400oilcontrolffluidospf50.png",
+    "method": "matched-local",
+    "score": 0.98
+  },
+  {
+    "product": "Anthelios UVMune 400 Oil Control Fluido SPF50+ Con Color",
+    "target": "anthelios-uvmune-400-oil-control-fluido-spf50-plus-con-color.png",
+    "source": "ANTHELIOSUVMUNE400OILCONTROLFLUIDOSPF50CONCOLOR.png",
+    "method": "matched-local",
+    "score": 0.999
+  },
+  {
+    "product": "Anthelios UVMune 400 Oil Control Gel-Crema SPF50+ Sin Perfume",
+    "target": "anthelios-uvmune-400-oil-control-gel-crema-spf50-plus-sin-perfume.png",
+    "source": "ANTHELIOSUVMUNE400OILCONTROLGELCREMASPF50SINPERFUME.png",
+    "method": "matched-local",
+    "score": 1.002
+  },
+  {
+    "product": "Anthelios UVMune 400 Oil Control Gel-Crema SPF50+ Con Color",
+    "target": "anthelios-uvmune-400-oil-control-gel-crema-spf50-plus-con-color.png",
+    "source": "antheliosuvmune400oilcontrolgelcremaspf50concolor.png",
+    "method": "matched-local",
+    "score": 1.001
+  },
+  {
+    "product": "Anthelios Loción Wet Skin SPF50+",
+    "target": "anthelios-locion-wet-skin-spf50-plus.png",
+    "source": "anthelios locion wetskinspf50.png",
+    "method": "matched-local",
+    "score": 0.971
+  },
+  {
+    "product": "Posthelios Gel Fondant",
+    "target": "posthelios-gel-fondant.png",
+    "source": "postheliosgelfondant.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Cicaplast B5 Serum",
+    "target": "cicaplast-b5-serum.png",
+    "source": "cicaplastb5serum.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Cicaplast Baume B5+",
+    "target": "cicaplast-baume-b5-plus.png",
+    "source": "cicaplastbaumeb5.png",
+    "method": "matched-local",
+    "score": 0.929
+  },
+  {
+    "product": "Cicaplast Baume B5 SPF50",
+    "target": "cicaplast-baume-b5-spf50.png",
+    "source": "cicaplastbaumeb5spf50.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Cicaplast Gel B5",
+    "target": "cicaplast-gel-b5.png",
+    "source": "cicaplastgelb5.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Cicaplast Manos",
+    "target": "cicaplast-manos.png",
+    "source": "cicaplastmanos.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Cicaplast Lavant B5",
+    "target": "cicaplast-lavant-b5.png",
+    "source": "cicaplastlavantb5.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Cicaplast Labios",
+    "target": "cicaplast-labios.png",
+    "source": "cicaplastlabios.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Effaclar AZ Gel-Crema",
+    "target": "effaclar-az-gel-crema.png",
+    "source": "effaclarAZGELCREMA.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Effaclar Duo+M Parches",
+    "target": "effaclar-duo-plus-m-parches.png",
+    "source": "effaclarduomparches.png",
+    "method": "matched-local",
+    "score": 0.945
+  },
+  {
+    "product": "Effaclar Duo+M Unifiant",
+    "target": "effaclar-duo-plus-m-unifiant.png",
+    "source": "effaclarduomunnifiant.png",
+    "method": "matched-local",
+    "score": 0.929
+  },
+  {
+    "product": "Effaclar Mat+",
+    "target": "effaclar-mat-plus.png",
+    "source": "effaclarkplus.png",
+    "method": "matched-local",
+    "score": 0.897
+  },
+  {
+    "product": "Effaclar A.I.",
+    "target": "effaclar-a-i.png",
+    "source": "Effaclar AI.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Effaclar Loción Astringente",
+    "target": "effaclar-locion-astringente.png",
+    "source": "effaclarlocionastrigente.png",
+    "method": "matched-local",
+    "score": 1.02
+  },
+  {
+    "product": "Effaclar Duo+M",
+    "target": "effaclar-duo-plus-m.png",
+    "source": "Effaclar duo plus spf 30.png",
+    "method": "matched-local",
+    "score": 0.873
+  },
+  {
+    "product": "Effaclar Duo+ SPF30",
+    "target": "effaclar-duo-plus-spf30.png",
+    "source": "Effaclar duo plus spf 30.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Effaclar Gel Limpiador Purificante +M Ecorecarga",
+    "target": "effaclar-gel-limpiador-purificante-plus-m-ecorecarga.png",
+    "source": "effaclargelimpiadorpurificantemplus.png",
+    "method": "matched-local",
+    "score": 0.88
+  },
+  {
+    "product": "Effaclar H Iso-Biome",
+    "target": "effaclar-h-iso-biome.png",
+    "source": "effaclarhisobiome.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Effaclar H Iso-Biome Crema Limpiadora",
+    "target": "effaclar-h-iso-biome-crema-limpiadora.png",
+    "source": "effaclarhisobiomecremalimpia.png",
+    "method": "matched-local",
+    "score": 0.973
+  },
+  {
+    "product": "Effaclar K+",
+    "target": "effaclar-k-plus.png",
+    "source": "effaclarkplus.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Effaclar Gel Purificante Micro-Exfoliante",
+    "target": "effaclar-gel-purificante-micro-exfoliante.png",
+    "source": "effaclargelpurificantemicroexfoliante.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Effaclar Gel Limpiador Purificante +M",
+    "target": "effaclar-gel-limpiador-purificante-plus-m.png",
+    "source": "effaclargelimpiadorpurificantemplus.png",
+    "method": "matched-local",
+    "score": 0.998
+  },
+  {
+    "product": "Effaclar Serum Ultra Concentrado",
+    "target": "effaclar-serum-ultra-concentrado.png",
+    "source": "effaclarserum.png",
+    "method": "matched-local",
+    "score": 0.659
+  },
+  {
+    "product": "Hyalu B5 Suractivated Serum",
+    "target": "hyalu-b5-suractivated-serum.png",
+    "source": "Hyalu B5 Suractivated Crema Recarga.png",
+    "method": "matched-local",
+    "score": 0.804
+  },
+  {
+    "product": "Hyalu B5 Suractivated Crema",
+    "target": "hyalu-b5-suractivated-crema.png",
+    "source": "Hyalu B5 Suractivated Crema Recarga.png",
+    "method": "matched-local",
+    "score": 0.913
+  },
+  {
+    "product": "Hyalu B5 Suractivated Crema Recarga",
+    "target": "hyalu-b5-suractivated-crema-recarga.png",
+    "source": "Hyalu B5 Suractivated Crema Recarga.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Hyalu B5 Suractivated Crema SPF30",
+    "target": "hyalu-b5-suractivated-crema-spf30.png",
+    "source": "Hyalu B5 Suractivated Crema Recarga.png",
+    "method": "matched-local",
+    "score": 0.84
+  },
+  {
+    "product": "Hyalu B5 Suractivated Crema SPF30 Recarga",
+    "target": "hyalu-b5-suractivated-crema-spf30-recarga.png",
+    "source": "Hyalu B5 Suractivated Crema Recarga.png",
+    "method": "matched-local",
+    "score": 0.965
+  },
+  {
+    "product": "Hyalu B5 Aquagel SPF30",
+    "target": "hyalu-b5-aquagel-spf30.png",
+    "source": "hyalub5aquagelspf30.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Hyalu B5 Crema",
+    "target": "hyalu-b5-crema.png",
+    "source": "hyalub5crema.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Hyalu B5 Ojos",
+    "target": "hyalu-b5-ojos.png",
+    "source": "hyalub5ojos.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Hydraphase HA Ojos",
+    "target": "hydraphase-ha-ojos.png",
+    "source": "hydraphase ha ojos.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Hydraphase HA Ligera",
+    "target": "hydraphase-ha-ligera.png",
+    "source": "hydraphasehaligera.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Hydraphase HA Rica",
+    "target": "hydraphase-ha-rica.png",
+    "source": "Hydraphase HA Rica.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Hydraphase HA UV SPF25 Ligera",
+    "target": "hydraphase-ha-uv-spf25-ligera.png",
+    "source": "hydraphasehauvspf25ligera.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Hydraphase HA UV SPF25 Rica",
+    "target": "hydraphase-ha-uv-spf25-rica.png",
+    "source": "hydraphase hauvspf25rica.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Lipikar Baume AP+MAX",
+    "target": "lipikar-baume-ap-plus-max.png",
+    "source": "lipikarbaumeapMAX.png",
+    "method": "matched-local",
+    "score": 0.935
+  },
+  {
+    "product": "Lipikar Gel Lavant Refill",
+    "target": "lipikar-gel-lavant-refill.png",
+    "source": "lipikargellavantrefill.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Lipikar Aceite Lavante AP+",
+    "target": "lipikar-aceite-lavante-ap-plus.png",
+    "source": "Lipikar aceite lavante ap plus.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Lipikar Baume Light AP+M",
+    "target": "lipikar-baume-light-ap-plus-m.png",
+    "source": "lipikarbaumelightapm.png",
+    "method": "matched-local",
+    "score": 0.949
+  },
+  {
+    "product": "Lipikar Aceite Lavante AP+ Refill Eco-Sostenible",
+    "target": "lipikar-aceite-lavante-ap-plus-refill-eco-sostenible.png",
+    "source": "lipikarsyndetaprefillecosostenible.png",
+    "method": "matched-local",
+    "score": 0.799
+  },
+  {
+    "product": "Lipikar Eczema Med",
+    "target": "lipikar-eczema-med.png",
+    "source": "lipikareczemamed.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Lipikar Fluido",
+    "target": "lipikar-fluido.png",
+    "source": "lipikarfluido.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Lipikar Gel de Ducha",
+    "target": "lipikar-gel-de-ducha.png",
+    "source": "lipikargelurea30.png",
+    "method": "matched-local",
+    "score": 0.767
+  },
+  {
+    "product": "Lipikar Gel Urea 30%",
+    "target": "lipikar-gel-urea-30.png",
+    "source": "lipikargelurea30.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Lipikar Leche Hidratante",
+    "target": "lipikar-leche-hidratante.png",
+    "source": "lipikarlechehidratante.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Lipikar Lait Urea 10%",
+    "target": "lipikar-lait-urea-10.png",
+    "source": "lipikarlaiturea10.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Lipikar Pain Surgras",
+    "target": "lipikar-pain-surgras.png",
+    "source": "lipikarpainsurgras.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Lipikar Syndet AP+ Refill Eco-Sostenible",
+    "target": "lipikar-syndet-ap-plus-refill-eco-sostenible.png",
+    "source": "lipikarsyndetaprefillecosostenible.png",
+    "method": "matched-local",
+    "score": 0.984
+  },
+  {
+    "product": "Lipikar Surgras",
+    "target": "lipikar-surgras.png",
+    "source": "lipikarsurgras.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Lipikar Syndet AP+",
+    "target": "lipikar-syndet-ap-plus.png",
+    "source": "lipikarsyndetap.png",
+    "method": "matched-local",
+    "score": 0.922
+  },
+  {
+    "product": "Mela B3 Gel Limpiador Facial Exfoliante Antimanchas",
+    "target": "mela-b3-gel-limpiador-facial-exfoliante-antimanchas.png",
+    "source": "MELA B3 Gel Limpiador Facial Exfoliante Antimancha.png",
+    "method": "matched-local",
+    "score": 1.029
+  },
+  {
+    "product": "Mela B3 Sérum Despigmentante con Niacinamida",
+    "target": "mela-b3-serum-despigmentante-con-niacinamida.png",
+    "source": "melab3serumdespigmentanteconniacinamida.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Mela B3 Crema Antimanchas SPF30 con Niacinamida",
+    "target": "mela-b3-crema-antimanchas-spf30-con-niacinamida.png",
+    "source": "MELA B3 Crema Antimanchas SPF30 Con Niacinamida.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Pigmentclar Ojos",
+    "target": "pigmentclar-ojos.png",
+    "source": "pigmentclarojos.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Pigmentclar UV SPF30",
+    "target": "pigmentclar-uv-spf30.png",
+    "source": "pigmentclarojos.png",
+    "method": "matched-local",
+    "score": 0.767
+  },
+  {
+    "product": "Nutritic Intense",
+    "target": "nutritic-intense.png",
+    "source": "nutriticintense.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Nutritic Intense Rica",
+    "target": "nutritic-intense-rica.png",
+    "source": "Nutritic intense rica.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Nutritic Labios",
+    "target": "nutritic-labios.png",
+    "source": "nutriticlabios.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Desmaquillante de Ojos Waterproof",
+    "target": "desmaquillante-de-ojos-waterproof.png",
+    "source": "Desmaquillante de ojos waterproof.png",
+    "method": "matched-local",
+    "score": 1.0
+  },
+  {
+    "product": "Loción Calmante",
+    "target": "locion-calmante.png",
+    "source": "locioncalmante.png",
+    "method": "matched-local",
+    "score": 1.0
+  },
+  {
+    "product": "Espuma Micelar",
+    "target": "espuma-micelar.png",
+    "source": "effaclar-agua-micelar.png",
+    "method": "matched-local",
+    "score": 0.625
+  },
+  {
+    "product": "Retinol B3 Serum",
+    "target": "retinol-b3-serum.png",
+    "source": "retinol b3 serum.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Redermic Retinol Concentrado",
+    "target": "redermic-retinol-concentrado.png",
+    "source": "redermic retinol concentrado.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Redermic Retinol Ojos",
+    "target": "redermic-retinol-ojos.png",
+    "source": "redermic retinol ojos.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Toleriane Crema Limpiadora",
+    "target": "toleriane-crema-limpiadora.png",
+    "source": "TOLERIANE Crema Limpiadora.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Toleriane Dermallergo Crema",
+    "target": "toleriane-dermallergo-crema.png",
+    "source": "TOLERIANE Dermallergo Crema.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Toleriane Dermallergo Ojos",
+    "target": "toleriane-dermallergo-ojos.png",
+    "source": "TOLERIANE Dermallergo Ojos.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Toleriane Dermallergo Fluido",
+    "target": "toleriane-dermallergo-fluido.png",
+    "source": "tolerianedermallergofluido.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Toleriane Dermallergo Noche",
+    "target": "toleriane-dermallergo-noche.png",
+    "source": "TOLERIANE Dermallergo Noche.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Toleriane Dermolimpiador",
+    "target": "toleriane-dermolimpiador.png",
+    "source": "TOLERIANE Dermolimpiador.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Toleriane Gel Espumoso Doble Limpiador Hidratante Purificante",
+    "target": "toleriane-gel-espumoso-doble-limpiador-hidratante-purificante.png",
+    "source": "TOLERIANE Gel Espumoso Doble Limpiador Hidratante Purificante.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Toleriane Kerium DS Concentrado",
+    "target": "toleriane-kerium-ds-concentrado.png",
+    "source": "TOLERIANE Kerium DS Concentrado.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Toleriane Rosaliac AR Concentrado",
+    "target": "toleriane-rosaliac-ar-concentrado.png",
+    "source": "TOLERIANE Rosaliac AR Concentrado.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Toleriane Rosaliac AR SPF30",
+    "target": "toleriane-rosaliac-ar-spf30.png",
+    "source": "TOLERIANE Rosaliac AR SPF 30.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Toleriane Rosaliac Gel Micelar Desmaquillante",
+    "target": "toleriane-rosaliac-gel-micelar-desmaquillante.png",
+    "source": "TOLERIANE Rosaliac Gel Micelar Desmaquillante.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Toleriane Sensitive Crema",
+    "target": "toleriane-sensitive-crema.png",
+    "source": "TOLERIANE Sensitive Crema.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Toleriane Sensitive Fluido",
+    "target": "toleriane-sensitive-fluido.png",
+    "source": "TOLERIANE Sensitive Fluido.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Toleriane Sensitive Rica",
+    "target": "toleriane-sensitive-rica.png",
+    "source": "TOLERIANE Sensitive Rica.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Toleriane Ultra Dermallergo Serum",
+    "target": "toleriane-ultra-dermallergo-serum.png",
+    "source": "TOLERIANE Ultra Dermallergo Serum.png",
+    "method": "matched-local",
+    "score": 1.0
+  },
+  {
+    "product": "Toleriane Compacto Mineral",
+    "target": "toleriane-compacto-mineral.png",
+    "source": "Toleriane polvos compactos.png",
+    "method": "matched-local",
+    "score": 0.708
+  },
+  {
+    "product": "Toleriane Base de Maquillaje Fluida Correctora de Alta Cobertura",
+    "target": "toleriane-base-de-maquillaje-fluida-correctora-de-alta-cobertura.png",
+    "source": "TOLERIANE fluido corrector.png",
+    "method": "matched-local",
+    "score": 0.575
+  },
+  {
+    "product": "Toleriane Lápiz de Ojos",
+    "target": "toleriane-lapiz-de-ojos.png",
+    "source": "Toleriane lapiz de ojos.png",
+    "method": "matched-local",
+    "score": 1.0
+  },
+  {
+    "product": "Toleriane Lápiz de Cejas",
+    "target": "toleriane-lapiz-de-cejas.png",
+    "source": "Toleriane lapiz de cejas.png",
+    "method": "matched-local",
+    "score": 1.0
+  },
+  {
+    "product": "Toleriane Máscara Volumen",
+    "target": "toleriane-mascara-volumen.png",
+    "source": "Toleriane mascara volumen.png",
+    "method": "matched-local",
+    "score": 1.0
+  },
+  {
+    "product": "Toleriane Máscara de Pestañas Waterproof",
+    "target": "toleriane-mascara-de-pestanas-waterproof.png",
+    "source": "Toleriane mascara waterproof.png",
+    "method": "matched-local",
+    "score": 0.839
+  },
+  {
+    "product": "Toleriane Laca de Uñas Silicium",
+    "target": "toleriane-laca-de-unas-silicium.png",
+    "source": "Toleriane silicium laca de unas.png",
+    "method": "matched-local",
+    "score": 0.704
+  },
+  {
+    "product": "Toleriane Teint Blush",
+    "target": "toleriane-teint-blush.png",
+    "source": "Toleriane teint blush.png",
+    "method": "matched-local",
+    "score": 1.0
+  },
+  {
+    "product": "Toleriane Teint Polvos Fijadores Matificantes",
+    "target": "toleriane-teint-polvos-fijadores-matificantes.png",
+    "source": "Toleriane teint polvos fijadores matificantes.png",
+    "method": "matched-local",
+    "score": 1.0
+  },
+  {
+    "product": "Pure Vitamin C12 Serum",
+    "target": "pure-vitamin-c12-serum.png",
+    "source": "PURE VITAMIN C12 Serum.png",
+    "method": "matched-local",
+    "score": 1.04
+  },
+  {
+    "product": "Pure Vitamin C Ojos",
+    "target": "pure-vitamin-c-ojos.png",
+    "source": "PURE VITAMIN C12 Serum.png",
+    "method": "matched-local",
+    "score": 0.783
+  },
+  {
+    "product": "Pure Vitamin C Crema Ligera",
+    "target": "pure-vitamin-c-crema-ligera.png",
+    "source": "PURE VITAMIN C12 Serum.png",
+    "method": "matched-local",
+    "score": 0.707
+  },
+  {
+    "product": "Kerium Suavidad Extrema",
+    "target": "kerium-suavidad-extrema.png",
+    "source": "kerium-mask-repair.png",
+    "method": "matched-local",
+    "score": 0.581
+  },
+  {
+    "product": "Kerium B5 Baume",
+    "target": "kerium-b5-baume.png",
+    "source": "kerium-conditioner-softness.png",
+    "method": "existing-reference",
+    "score": 1.0
+  },
+  {
+    "product": "Kerium Lipid-Repair",
+    "target": "kerium-lipid-repair.png",
+    "source": "kerium-mask-repair.png",
+    "method": "existing-reference",
+    "score": 1.0
+  },
+  {
+    "product": "Kerium Niacin-Barrier",
+    "target": "kerium-niacin-barrier.png",
+    "source": null,
+    "method": "generated-placeholder",
+    "score": 0
+  }
+]

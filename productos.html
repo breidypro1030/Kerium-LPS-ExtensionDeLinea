@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestros Productos · Kerium La Roche-Posay</title>
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/productos.css" />
+</head>
+<body>
+
+  <!-- Header inyectado dinámicamente -->
+
+  <main class="products-page">
+
+    <!-- ══════════════════════════════════════════
+         HERO DE PRODUCTOS
+         ══════════════════════════════════════════ -->
+    <section class="page-hero-strip products-hero">
+      <!--
+        ════════════════════════════════════════════
+        IMAGEN DE FONDO: HERO PRODUCTOS
+        ════════════════════════════════════════════
+        En productos.css, en .products-hero, añade:
+          background-image:
+            linear-gradient(to right, rgba(238,245,250,0.95) 40%, rgba(238,245,250,0.7) 100%),
+            url("../img/products-hero.jpg");
+          background-size: cover;
+          background-position: center;
+        Dimensiones: 1920×600 px, JPG/WebP
+        → Imagen de todos los productos Kerium juntos
+        → Fondo claro con productos bien iluminados
+        ════════════════════════════════════════════
+      -->
+      <span class="hero-badge">CATÁLOGO DINÁMICO</span>
+      <h1>Catalogo de La Roche-Posay y extension Kerium</h1>
+      <p>
+        Catálogo dermatológico con productos La Roche-Posay y la extensión
+        Kerium para tratar el ecosistema del cuero cabelludo.
+      </p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:8px">
+        <a href="localizador.html" class="btn-primary">Encontrar farmacia</a>
+        <a href="historia.html"   class="btn-secondary">Nuestra historia</a>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         FILTROS
+         ══════════════════════════════════════════ -->
+    <section class="filter-bar">
+      <div class="filter-inner">
+        <span style="font-weight:600;font-size:.9rem;color:var(--muted)">Filtrar por:</span>
+        <div class="filter-row" id="filterRow" aria-label="Filtros de producto"></div>
+      </div>
+    </section>
+
+    <section class="product-collection" id="products" aria-live="polite"></section>
+
+    <!-- ══════════════════════════════════════════
+         BANNER CIENTÍFICO
+         ══════════════════════════════════════════ -->
+    <section class="science-banner">
+      <!--
+        ════════════════════════════════════════════
+        IMAGEN: BANNER CIENTÍFICO / LABORATORIO
+        ════════════════════════════════════════════
+        <img src="img/science-bg.jpg"
+             alt="Laboratorio dermatológico La Roche-Posay"
+             class="science-bg-img" />
+        Dimensiones: 1920×500 px, JPG
+        → Foto de laboratorio / científicos / ingredientes
+        → Superponer con overlay semitransparente blanco
+
+        Alternativa en CSS, en .science-banner:
+        background-image: url("../img/science-bg.jpg");
+        ════════════════════════════════════════════
+      -->
+      <div class="science-content">
+        <span class="section-tag">Ciencia</span>
+        <h2 class="section-h2">Dermatología al servicio del cabello</h2>
+        <p>Cada fórmula Kerium combina Agua Termal de La Roche-Posay con activos como
+        Vitamina B5, Niacinamida, Madecassoside, LHA y prebióticos para cuidar el microbioma
+        del cuero cabelludo sensible.</p>
+        <a href="historia.html" class="btn-secondary">Conocer nuestra historia</a>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="javascript/header-footer.js"></script>
+  <script src="javascript/shared.js"></script>
+  <script src="javascript/catalog-renderer.js"></script>
+  <script src="javascript/productos.js"></script>
+</body>
+</html>

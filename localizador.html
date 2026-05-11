@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puntos de venta · Kerium La Roche-Posay</title>
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/localizador.css" />
+</head>
+<body>
+
+  <main class="locator-page" data-locator-page>
+    <section class="locator-hero">
+      <div class="locator-hero-copy">
+        <span class="section-tag">Puntos de venta autorizados</span>
+        <h1>Encuentra Kerium en canales dermocosméticos selectivos</h1>
+        <p>
+          Busca farmacias, clínicas dermatológicas y tiendas especializadas en República Dominicana.
+          El mapa se actualiza con resultados de Google Maps para mantener la disponibilidad al día.
+        </p>
+      </div>
+      <div class="locator-hero-panel" aria-label="Resumen de búsqueda">
+        <img src="img/localizador-puntos-venta.png" alt="Puntos de venta autorizados Kerium en República Dominicana" />
+        <strong>República Dominicana</strong>
+        <span>Farmacias · Clínicas · Tiendas dermocosméticas</span>
+      </div>
+    </section>
+
+    <section class="locator-tool" aria-label="Localizador de puntos de venta">
+      <form class="locator-search" id="locatorForm">
+        <button type="button" class="locator-geo-btn" id="geoBtn">
+          Usar mi ubicación
+        </button>
+
+        <span class="locator-separator">o</span>
+
+        <label class="locator-field" for="locationInput">
+          <span>Ciudad, sector o provincia</span>
+          <input id="locationInput" type="search" placeholder="Ej: Santo Domingo, Santiago, Punta Cana" autocomplete="postal-code" />
+        </label>
+
+        <button type="submit" class="btn-primary locator-submit">
+          Buscar
+        </button>
+      </form>
+
+      <div class="locator-filters" aria-label="Filtrar punto de venta">
+        <button type="button" class="locator-filter active" data-chain="all" aria-pressed="true">Todos</button>
+        <button type="button" class="locator-filter" data-chain="farmacias" aria-pressed="false">Farmacias</button>
+        <button type="button" class="locator-filter" data-chain="clinicas" aria-pressed="false">Clínicas</button>
+        <button type="button" class="locator-filter" data-chain="tiendas" aria-pressed="false">Tiendas especializadas</button>
+      </div>
+
+      <div class="locator-layout">
+        <section class="locator-map-shell" aria-label="Mapa de puntos de venta">
+          <iframe
+            id="locatorMap"
+            title="Mapa de puntos de venta autorizados Kerium en República Dominicana"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Farmacias%20Los%20Hidalgos%20Farma%20Xtra%20The%20Beauty%20Lab%20Rep%C3%BAblica%20Dominicana&output=embed">
+          </iframe>
+        </section>
+
+        <aside class="locator-results" aria-live="polite">
+          <div class="locator-status" id="locatorStatus">
+            Mostrando puntos de venta autorizados en República Dominicana.
+          </div>
+
+          <div class="locator-card" data-store-card="farmacias" data-store-query="Farmacias Los Hidalgos">
+            <span class="locator-card-kicker">Farmacias</span>
+            <h2>Farmacias Los Hidalgos</h2>
+            <p>Canal farmacéutico reconocido para productos dermocosméticos y cuidado especializado.</p>
+            <button type="button" class="btn-secondary quick-search" data-chain="farmacias">
+              Ver farmacias cerca de mí
+            </button>
+          </div>
+
+          <div class="locator-card" data-store-card="farmacias" data-store-query="Farma Xtra">
+            <span class="locator-card-kicker">Farmacias</span>
+            <h2>Farma Xtra</h2>
+            <p>Punto de venta farmacéutico para rutinas dermocosméticas de alta rotación.</p>
+            <button type="button" class="btn-secondary quick-search" data-chain="farmacias">
+              Buscar Farma Xtra
+            </button>
+          </div>
+
+          <div class="locator-card" data-store-card="farmacias" data-store-query="Medicar">
+            <span class="locator-card-kicker">Farmacias</span>
+            <h2>Medicar</h2>
+            <p>Canal farmacéutico especializado para productos de cuidado de piel y cuero cabelludo.</p>
+            <button type="button" class="btn-secondary quick-search" data-chain="farmacias">
+              Buscar Medicar
+            </button>
+          </div>
+
+          <div class="locator-card" data-store-card="clinicas" data-store-query="Instituto Dermatológico Dominicano">
+            <span class="locator-card-kicker">Clínicas</span>
+            <h2>Instituto Dermatológico Dominicano</h2>
+            <p>Canal clínico alineado con el posicionamiento dermatológico de La Roche-Posay.</p>
+            <button type="button" class="btn-secondary quick-search" data-chain="clinicas">
+              Ver clínicas cerca de mí
+            </button>
+          </div>
+
+          <div class="locator-card" data-store-card="clinicas" data-store-query="clínicas dermatológicas piel cabello">
+            <span class="locator-card-kicker">Clínicas</span>
+            <h2>Clínicas especializadas en piel y cabello</h2>
+            <p>Centros de consulta y recomendación profesional para rutinas capilares dermatológicas.</p>
+            <button type="button" class="btn-secondary quick-search" data-chain="clinicas">
+              Buscar clínicas especializadas
+            </button>
+          </div>
+
+          <div class="locator-card" data-store-card="tiendas" data-store-query="The Beauty Lab Aliss Dominicana Medlaser">
+            <span class="locator-card-kicker">Tiendas especializadas</span>
+            <h2>The Beauty Lab · Aliss Dominicana · Medlaser</h2>
+            <p>Tiendas y espacios especializados para compra asistida de dermocosmética.</p>
+            <button type="button" class="btn-secondary quick-search" data-chain="tiendas">
+              Ver tiendas cerca de mí
+            </button>
+          </div>
+
+          <a class="btn-primary locator-map-link" id="openMapsLink" href="https://www.google.com/maps/search/?api=1&query=Farmacias%20Los%20Hidalgos%20Farma%20Xtra%20The%20Beauty%20Lab%20Rep%C3%BAblica%20Dominicana" target="_blank" rel="noopener">
+            Abrir en Google Maps
+          </a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="javascript/header-footer.js"></script>
+  <script src="javascript/shared.js"></script>
+  <script src="javascript/localizador.js"></script>
+</body>
+</html>
